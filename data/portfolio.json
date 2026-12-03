@@ -1,266 +1,266 @@
 {
-  "as_of": "2026-12-02T12:04:18",
-  "fx_rate": 5.5717,
+  "as_of": "2026-12-03T16:10:24",
+  "fx_rate": 5.6093,
   "summary": {
-    "total_brl": 3380678.07,
-    "total_usd": 606758.8,
-    "monthly_pct": 0.2191,
-    "annual_pct": 6.1386,
-    "cdi_annual_pct": 12.8311,
-    "sp500_brl_annual_pct": 10.0478,
-    "vs_cdi_pp": -6.6925,
-    "vs_sp500_brl_pp": -3.9092
+    "total_brl": 3395438.59,
+    "total_usd": 605323.04,
+    "monthly_pct": 0.2508,
+    "annual_pct": 6.1808,
+    "cdi_annual_pct": 12.8884,
+    "sp500_brl_annual_pct": 10.7809,
+    "vs_cdi_pp": -6.7076,
+    "vs_sp500_brl_pp": -4.6001
   },
   "allocation_by_type": {
-    "BR Fund": 0.154251,
-    "Fixed Income": 0.235223,
-    "US Fixed Income": 0.385607,
-    "US Money Market": 0.140875,
-    "US Equity": 0.084044
+    "BR Fund": 0.154005,
+    "Fixed Income": 0.23431,
+    "US Fixed Income": 0.386249,
+    "US Money Market": 0.141209,
+    "US Equity": 0.084227
   },
   "assets": [
     {
       "name": "BTG SP 500 BRL FIM",
       "type": "BR Fund",
-      "value_brl": 223417.734646,
-      "value_usd": 40098.664823,
-      "monthly_pct": -0.029047,
-      "annual_pct": 0.152706,
-      "weight_pct": 0.066087
+      "value_brl": 225603.578104,
+      "value_usd": 40219.559056,
+      "monthly_pct": 0.009784,
+      "annual_pct": 0.163984,
+      "weight_pct": 0.066443
     },
     {
       "name": "BTG Pactual Cred Corp I FIC FI RF CP LP",
       "type": "BR Fund",
-      "value_brl": 104283.780688,
-      "value_usd": 18716.6895,
-      "monthly_pct": 0.00603,
-      "annual_pct": 0.123571,
-      "weight_pct": 0.030847
+      "value_brl": 104346.349638,
+      "value_usd": 18602.383024,
+      "monthly_pct": 0.0006,
+      "annual_pct": 0.124245,
+      "weight_pct": 0.030731
     },
     {
       "name": "Legacy Debentures Incentivado Infra FIRF",
       "type": "BR Fund",
-      "value_brl": 98219.600774,
-      "value_usd": 17628.299994,
-      "monthly_pct": 0.017123,
-      "annual_pct": 0.026768,
-      "weight_pct": 0.029053
+      "value_brl": 98126.061537,
+      "value_usd": 17493.458925,
+      "monthly_pct": -0.000952,
+      "annual_pct": 0.02579,
+      "weight_pct": 0.028899
     },
     {
       "name": "Itau Janeiro Dist FICFIM RL",
       "type": "BR Fund",
-      "value_brl": 56057.933517,
-      "value_usd": 10061.190041,
-      "monthly_pct": 0.021337,
-      "annual_pct": 0.086088,
-      "weight_pct": 0.016582
+      "value_brl": 56194.962487,
+      "value_usd": 10018.177156,
+      "monthly_pct": 0.002444,
+      "annual_pct": 0.088743,
+      "weight_pct": 0.01655
     },
     {
       "name": "Ibiuna Long Biased FIC FIM",
       "type": "BR Fund",
-      "value_brl": 39493.88825,
-      "value_usd": 7088.301159,
-      "monthly_pct": 0.060685,
-      "annual_pct": -0.198066,
-      "weight_pct": 0.011682
+      "value_brl": 38642.398073,
+      "value_usd": 6888.987419,
+      "monthly_pct": -0.02156,
+      "annual_pct": -0.215356,
+      "weight_pct": 0.011381
     },
     {
       "name": "BTG CDB CDBC2434WQ7",
       "type": "Fixed Income",
-      "value_brl": 113809.13,
-      "value_usd": 20426.284264,
+      "value_brl": 113866.93,
+      "value_usd": 20299.667914,
       "monthly_pct": 0.009694,
-      "annual_pct": 0.30031,
-      "weight_pct": 0.033665
+      "annual_pct": 0.300971,
+      "weight_pct": 0.033535
     },
     {
       "name": "BTG CDB CDB425A5JXK",
       "type": "Fixed Income",
-      "value_brl": 146804.26,
-      "value_usd": 26348.198479,
+      "value_brl": 146878.82,
+      "value_usd": 26184.874481,
       "monthly_pct": 0.009694,
-      "annual_pct": 0.243286,
-      "weight_pct": 0.043425
+      "annual_pct": 0.243917,
+      "weight_pct": 0.043258
     },
     {
       "name": "BTG CDB CDBC259DK99",
       "type": "Fixed Income",
-      "value_brl": 34176.33,
-      "value_usd": 6133.914139,
+      "value_brl": 34194.25,
+      "value_usd": 6095.992221,
       "monthly_pct": 0.010011,
-      "annual_pct": 0.139211,
-      "weight_pct": 0.010109
+      "annual_pct": 0.139808,
+      "weight_pct": 0.010071
     },
     {
       "name": "BTG CDB CDBC25B6ZMI",
       "type": "Fixed Income",
-      "value_brl": 15291.08,
-      "value_usd": 2744.419071,
+      "value_brl": 15298.84,
+      "value_usd": 2727.406205,
       "monthly_pct": 0.009694,
-      "annual_pct": 0.132672,
-      "weight_pct": 0.004523
+      "annual_pct": 0.133248,
+      "weight_pct": 0.004506
     },
     {
       "name": "BTG CDB CDBC25E5G8U",
       "type": "Fixed Income",
-      "value_brl": 5085.8,
-      "value_usd": 912.791412,
+      "value_brl": 5088.38,
+      "value_usd": 907.132775,
       "monthly_pct": 0.009694,
-      "annual_pct": 0.130178,
-      "weight_pct": 0.001504
+      "annual_pct": 0.130752,
+      "weight_pct": 0.001499
     },
     {
       "name": "BTG CDB CDB1262RPDL",
       "type": "Fixed Income",
-      "value_brl": 25921.64,
-      "value_usd": 4652.375317,
+      "value_brl": 25934.92,
+      "value_usd": 4623.557194,
       "monthly_pct": 0.009782,
-      "annual_pct": 0.127028,
-      "weight_pct": 0.007668
+      "annual_pct": 0.127605,
+      "weight_pct": 0.007638
     },
     {
       "name": "BTG CDB CDB2265HNQI",
       "type": "Fixed Income",
-      "value_brl": 43400.05,
-      "value_usd": 7789.372947,
+      "value_brl": 43422.31,
+      "value_usd": 7741.127938,
       "monthly_pct": 0.009791,
-      "annual_pct": 0.112822,
-      "weight_pct": 0.012838
+      "annual_pct": 0.113393,
+      "weight_pct": 0.012788
     },
     {
       "name": "BTG CDB CDB2269VVVQ",
       "type": "Fixed Income",
       "value_brl": 8568.96,
-      "value_usd": 1537.94351,
+      "value_usd": 1527.634427,
       "monthly_pct": 0.008433,
       "annual_pct": 0.07112,
-      "weight_pct": 0.002535
+      "weight_pct": 0.002524
     },
     {
       "name": "BTG CDB CDB326BBH2K",
       "type": "Fixed Income",
-      "value_brl": 549.62,
-      "value_usd": 98.644936,
+      "value_brl": 549.91,
+      "value_usd": 98.035403,
       "monthly_pct": 0.010084,
-      "annual_pct": 0.099236,
-      "weight_pct": 0.000163
+      "annual_pct": 0.099817,
+      "weight_pct": 0.000162
     },
     {
       "name": "BTG CDB CDB326EP9OW",
       "type": "Fixed Income",
       "value_brl": 16588.01,
-      "value_usd": 2977.190034,
+      "value_usd": 2957.233451,
       "monthly_pct": 0.010969,
       "annual_pct": 0.070194,
-      "weight_pct": 0.004907
+      "weight_pct": 0.004885
     },
     {
       "name": "Banco Pan CDB4261N1HO",
       "type": "Fixed Income",
-      "value_brl": 21847.83,
-      "value_usd": 3921.214283,
+      "value_brl": 21859.14,
+      "value_usd": 3896.946048,
       "monthly_pct": 0.009889,
-      "annual_pct": 0.092391,
-      "weight_pct": 0.006463
+      "annual_pct": 0.092957,
+      "weight_pct": 0.006438
     },
     {
       "name": "Banco Digimais CDB326BCB59",
       "type": "Fixed Income",
-      "value_brl": 56362.36,
-      "value_usd": 10115.828029,
+      "value_brl": 56394.75,
+      "value_usd": 10053.794346,
       "monthly_pct": 0.010977,
-      "annual_pct": 0.105144,
-      "weight_pct": 0.016672
+      "annual_pct": 0.10578,
+      "weight_pct": 0.016609
     },
     {
       "name": "Banco Digimais CDB4265BSN1",
       "type": "Fixed Income",
-      "value_brl": 16405.52,
-      "value_usd": 2944.437015,
+      "value_brl": 16414.59,
+      "value_usd": 2926.316938,
       "monthly_pct": 0.01056,
-      "annual_pct": 0.093701,
-      "weight_pct": 0.004853
+      "annual_pct": 0.094306,
+      "weight_pct": 0.004834
     },
     {
       "name": "BTG CDB CDB005L6CE3",
       "type": "Fixed Income",
-      "value_brl": 108636.31,
-      "value_usd": 19497.874639,
+      "value_brl": 108692.58,
+      "value_usd": 19377.208806,
       "monthly_pct": 0.009889,
-      "annual_pct": 0.086363,
-      "weight_pct": 0.032134
+      "annual_pct": 0.086926,
+      "weight_pct": 0.032011
     },
     {
       "name": "BTG CDB CDB005L6CFY",
       "type": "Fixed Income",
       "value_brl": 64210.12,
-      "value_usd": 11524.331693,
+      "value_usd": 11447.082245,
       "monthly_pct": 0.006234,
       "annual_pct": 0.070169,
-      "weight_pct": 0.018993
+      "weight_pct": 0.018911
     },
     {
       "name": "Banco Digimais CDB4269QPBJ",
       "type": "Fixed Income",
-      "value_brl": 108877.67,
-      "value_usd": 19541.193553,
+      "value_brl": 108937.43,
+      "value_usd": 19420.859528,
       "monthly_pct": 0.010481,
-      "annual_pct": 0.088777,
-      "weight_pct": 0.032206
+      "annual_pct": 0.089374,
+      "weight_pct": 0.032083
     },
     {
       "name": "PicPay Bank CDB426CWIV7",
       "type": "Fixed Income",
-      "value_brl": 8679.14,
-      "value_usd": 1557.718443,
+      "value_brl": 8683.86,
+      "value_usd": 1548.118266,
       "monthly_pct": 0.010374,
-      "annual_pct": 0.084893,
-      "weight_pct": 0.002567
+      "annual_pct": 0.085482,
+      "weight_pct": 0.002558
     },
     {
       "name": "PIMCO Low Duration Income Fund Cl A",
       "type": "US Fixed Income",
-      "value_brl": 189301.639659,
+      "value_brl": 190579.122148,
       "value_usd": 33975.561569,
       "monthly_pct": -0.002475,
       "annual_pct": 0.006664,
-      "weight_pct": 0.055995
+      "weight_pct": 0.056128
     },
     {
       "name": "BlackRock High Yield Portfolio Cl A",
       "type": "US Fixed Income",
-      "value_brl": 637825.816669,
+      "value_brl": 642130.118064,
       "value_usd": 114475.977828,
       "monthly_pct": 0.0,
       "annual_pct": 0.000909,
-      "weight_pct": 0.188668
+      "weight_pct": 0.189116
     },
     {
       "name": "PIMCO Income Fund Cl A",
       "type": "US Fixed Income",
-      "value_brl": 476484.799419,
-      "value_usd": 85518.744943,
-      "monthly_pct": -0.006699,
-      "annual_pct": -0.014698,
-      "weight_pct": 0.140944
+      "value_brl": 478776.008493,
+      "value_usd": 85353.965171,
+      "monthly_pct": -0.008612,
+      "annual_pct": -0.016596,
+      "weight_pct": 0.141006
     },
     {
       "name": "Money Market Fund (DGCS)",
       "type": "US Money Market",
-      "value_brl": 476253.26774,
+      "value_brl": 479467.21354,
       "value_usd": 85477.19,
-      "monthly_pct": 0.003274,
-      "annual_pct": 0.039286,
-      "weight_pct": 0.140875
+      "monthly_pct": 0.003278,
+      "annual_pct": 0.039336,
+      "weight_pct": 0.141209
     },
     {
       "name": "SPDR S&P 500 ETF Trust",
       "type": "US Equity",
-      "value_brl": 284125.777274,
-      "value_usd": 50994.449158,
-      "monthly_pct": 0.008364,
-      "annual_pct": 0.092243,
-      "weight_pct": 0.084044
+      "value_brl": 285988.979116,
+      "value_usd": 50984.788147,
+      "monthly_pct": 0.008173,
+      "annual_pct": 0.092036,
+      "weight_pct": 0.084227
     }
   ]
 }
