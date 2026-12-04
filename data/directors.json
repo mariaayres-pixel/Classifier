@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-03T05:47:04.663335",
+  "gerado_em": "2026-12-04T06:29:18.175785",
   "periodo": {
     "inicio": "2026-01-01",
-    "fim": "2026-12-03"
+    "fim": "2026-12-04"
   },
   "diretores": [
     {
@@ -125,7 +125,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-03T05:47:04.663335"
+      "atualizado_em": "2026-12-04T06:29:18.175785"
     },
     {
       "slug": "arrecadação",
@@ -156,7 +156,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-03T05:47:04.663335"
+      "atualizado_em": "2026-12-04T06:29:18.175785"
     },
     {
       "slug": "comunicação",
@@ -303,7 +303,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-03T05:47:04.663335"
+      "atualizado_em": "2026-12-04T06:29:18.175785"
     },
     {
       "slug": "conferências",
@@ -543,7 +543,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-03T05:47:04.663335"
+      "atualizado_em": "2026-12-04T06:29:18.175785"
     },
     {
       "slug": "gente-&-gestão",
@@ -892,7 +892,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-03T05:47:04.663335"
+      "atualizado_em": "2026-12-04T06:29:18.175785"
     },
     {
       "slug": "impacto-social",
@@ -1096,7 +1096,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-03T05:47:04.663335"
+      "atualizado_em": "2026-12-04T06:29:18.175785"
     },
     {
       "slug": "presidência",
@@ -1386,7 +1386,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-03T05:47:04.663335"
+      "atualizado_em": "2026-12-04T06:29:18.175785"
     },
     {
       "slug": "rede-brasa",
@@ -1487,7 +1487,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-03T05:47:04.663335"
+      "atualizado_em": "2026-12-04T06:29:18.175785"
     },
     {
       "slug": "relações-corporativas",
@@ -1634,8 +1634,8 @@
           "data": "2026-10-15",
           "vencimento": "2026-11-14",
           "total": 3690.0,
-          "emAberto": 3690.0,
-          "status": "Atrasado"
+          "emAberto": 0.0,
+          "status": "Pago"
         },
         {
           "id": "1950",
@@ -1998,18 +1998,6 @@
           "status": "Pago"
         },
         {
-          "id": "756",
-          "numero": "1030",
-          "parceiro": "Grupo NC (deleted)",
-          "iniciativa": "—",
-          "descricao": "Exposição de Marca\n- 6 semanas de divulgação\n- 2 post LinkedIn\n- 1 post instagram\n- 4 storiee imagem insta\n- 1 storiee vídeo\n- 1 Info Session online",
-          "data": "2026-01-23",
-          "vencimento": "2026-02-22",
-          "total": 3000.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
           "id": "767",
           "numero": "Concordia",
           "parceiro": "Concordia University Wisconsin",
@@ -2058,10 +2046,10 @@
           "status": "Pago"
         }
       ],
-      "receita_total": 591828.81,
-      "a_receber": 180872.0,
-      "parcerias_ativas": 41,
-      "atualizado_em": "2026-12-03T05:47:04.663335"
+      "receita_total": 588828.81,
+      "a_receber": 177182.0,
+      "parcerias_ativas": 40,
+      "atualizado_em": "2026-12-04T06:29:18.175785"
     },
     {
       "slug": "tecnologia",
@@ -2107,7 +2095,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-03T05:47:04.663335"
+      "atualizado_em": "2026-12-04T06:29:18.175785"
     }
   ]
 }
