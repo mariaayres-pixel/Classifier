@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-08T00:07:31.332842",
+  "gerado_em": "2026-12-08T11:25:37.226115",
   "periodo": {
     "inicio": "2026-01-01",
     "fim": "2026-12-08"
@@ -30,6 +30,123 @@
         }
       ],
       "lancamentos": [
+        {
+          "data": "2026-12-04",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX9095",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX9095",
+          "valor": 0.61
+        },
+        {
+          "data": "2026-12-04",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX4348",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX4348",
+          "valor": 0.14
+        },
+        {
+          "data": "2026-12-04",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX0768",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX0768",
+          "valor": 0.68
+        },
+        {
+          "data": "2026-12-03",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX7413",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX7413",
+          "valor": 0.71
+        },
+        {
+          "data": "2026-12-02",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX8567",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX8567",
+          "valor": 0.51
+        },
+        {
+          "data": "2026-12-01",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX4676",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX4676",
+          "valor": 0.65
+        },
+        {
+          "data": "2026-12-01",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX4645",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX4645",
+          "valor": 0.34
+        },
+        {
+          "data": "2026-11-26",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX1092",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX1092",
+          "valor": 0.66
+        },
+        {
+          "data": "2026-11-23",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX5487",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX5487",
+          "valor": 0.19
+        },
+        {
+          "data": "2026-11-23",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX7583",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX7583",
+          "valor": 0.26
+        },
+        {
+          "data": "2026-11-23",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX9598",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX9598",
+          "valor": 0.85
+        },
+        {
+          "data": "2026-11-23",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX8430",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX8430",
+          "valor": 0.23
+        },
+        {
+          "data": "2026-11-22",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX2740",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX2740",
+          "valor": 0.29
+        },
         {
           "data": "2026-11-21",
           "tipo": "Expense",
@@ -125,7 +242,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-08T00:07:31.332842"
+      "atualizado_em": "2026-12-08T11:25:37.226115"
     },
     {
       "slug": "arrecadação",
@@ -141,22 +258,12 @@
           "orcamento": 0.0
         }
       ],
-      "lancamentos": [
-        {
-          "data": "2026-11-13",
-          "tipo": "Expense",
-          "fornecedor": "OVERDRAFT ITEM FEE FOR ACTIVITY OF 11-12                    ELECTRONIC TRANSACTION                                      POSTING DATE 11-12-26  POSTING SEQ 00001",
-          "conta": "BRASA Checking (0511) - 1",
-          "categoria": "Despesas Administrativas",
-          "descricao": "OVERDRAFT ITEM FEE FOR ACTIVITY OF 11-12                    ELECTRONIC TRANSACTION                                      POSTING DATE 11-12-26  POSTING SEQ 00001",
-          "valor": 10.0
-        }
-      ],
+      "lancamentos": [],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-08T00:07:31.332842"
+      "atualizado_em": "2026-12-08T11:25:37.226115"
     },
     {
       "slug": "comunicação",
@@ -209,6 +316,123 @@
       ],
       "lancamentos": [
         {
+          "data": "2026-12-04",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX9095",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX9095",
+          "valor": 0.61
+        },
+        {
+          "data": "2026-12-04",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX4348",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX4348",
+          "valor": 0.14
+        },
+        {
+          "data": "2026-12-04",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX0768",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX0768",
+          "valor": 0.68
+        },
+        {
+          "data": "2026-12-03",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX7413",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX7413",
+          "valor": 0.71
+        },
+        {
+          "data": "2026-12-02",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX8567",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX8567",
+          "valor": 0.51
+        },
+        {
+          "data": "2026-12-01",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX4676",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX4676",
+          "valor": 0.65
+        },
+        {
+          "data": "2026-12-01",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX4645",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX4645",
+          "valor": 0.34
+        },
+        {
+          "data": "2026-11-26",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX1092",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX1092",
+          "valor": 0.66
+        },
+        {
+          "data": "2026-11-23",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX5487",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX5487",
+          "valor": 0.19
+        },
+        {
+          "data": "2026-11-23",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX7583",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX7583",
+          "valor": 0.26
+        },
+        {
+          "data": "2026-11-23",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX9598",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX9598",
+          "valor": 0.85
+        },
+        {
+          "data": "2026-11-23",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX8430",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX8430",
+          "valor": 0.23
+        },
+        {
+          "data": "2026-11-22",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX2740",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX2740",
+          "valor": 0.29
+        },
+        {
           "data": "2026-11-21",
           "tipo": "Expense",
           "fornecedor": "Wise",
@@ -303,7 +527,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-08T00:07:31.332842"
+      "atualizado_em": "2026-12-08T11:25:37.226115"
     },
     {
       "slug": "conferências",
@@ -447,103 +671,13 @@
           "categoria": "Viagens e Hospedagem – Transporte Local Board",
           "descricao": "Sent money to Ana Laura Gandolfo Macedo (fee: 0.27 USD) 0.27",
           "valor": 93.34
-        },
-        {
-          "data": "2026-11-15",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Stephanie Coelho Passos (fee: 0.21 USD) 0.21",
-          "conta": "WISE USD 5392",
-          "categoria": "Reconhecimento e Premiações",
-          "descricao": "Sent money to Stephanie Coelho Passos (fee: 0.21 USD) 0.21",
-          "valor": 71.97
-        },
-        {
-          "data": "2026-11-14",
-          "tipo": "Expense",
-          "fornecedor": "TRANSACTION FEE",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "TRANSACTION FEE",
-          "valor": 15.0
-        },
-        {
-          "data": "2026-11-14",
-          "tipo": "Expense",
-          "fornecedor": "Uber",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "UBER RIDES",
-          "valor": 33.31
-        },
-        {
-          "data": "2026-11-14",
-          "tipo": "Expense",
-          "fornecedor": "Uber",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "UBR* PENDING.UBER.COM",
-          "valor": 57.57
-        },
-        {
-          "data": "2026-11-14",
-          "tipo": "Expense",
-          "fornecedor": "BOLT.EU/B/XXXXXX1021",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "BOLT.EU/B/XXXXXX1021",
-          "valor": 38.65
-        },
-        {
-          "data": "2026-11-13",
-          "tipo": "Expense",
-          "fornecedor": "Uber",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "UBR* PENDING.UBER.COM",
-          "valor": 71.96
-        },
-        {
-          "data": "2026-11-13",
-          "tipo": "Expense",
-          "fornecedor": "BOLT.EU/B/XXXXXX1704",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "BOLT.EU/B/XXXXXX1704",
-          "valor": 40.97
-        },
-        {
-          "data": "2026-11-13",
-          "tipo": "Expense",
-          "fornecedor": "Uber",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "UBR* PENDING.UBER.COM",
-          "valor": 35.52
-        },
-        {
-          "data": "2026-11-13",
-          "tipo": "Expense",
-          "fornecedor": "BOLT.EU/B/XXXXXX1703",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "BOLT.EU/B/XXXXXX1703",
-          "valor": 22.1
-        },
-        {
-          "data": "2026-11-13",
-          "tipo": "Expense",
-          "fornecedor": "BOLT.EU/B/XXXXXX1626",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "BOLT.EU/B/XXXXXX1626",
-          "valor": 18.77
         }
       ],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-08T00:07:31.332842"
+      "atualizado_em": "2026-12-08T11:25:37.226115"
     },
     {
       "slug": "gente-&-gestão",
@@ -590,6 +724,123 @@
         }
       ],
       "lancamentos": [
+        {
+          "data": "2026-12-04",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX9095",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX9095",
+          "valor": 0.61
+        },
+        {
+          "data": "2026-12-04",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX4348",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX4348",
+          "valor": 0.14
+        },
+        {
+          "data": "2026-12-04",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX0768",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX0768",
+          "valor": 0.68
+        },
+        {
+          "data": "2026-12-03",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX7413",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX7413",
+          "valor": 0.71
+        },
+        {
+          "data": "2026-12-02",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX8567",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX8567",
+          "valor": 0.51
+        },
+        {
+          "data": "2026-12-01",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX4676",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX4676",
+          "valor": 0.65
+        },
+        {
+          "data": "2026-12-01",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX4645",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX4645",
+          "valor": 0.34
+        },
+        {
+          "data": "2026-11-26",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX1092",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX1092",
+          "valor": 0.66
+        },
+        {
+          "data": "2026-11-23",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX5487",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX5487",
+          "valor": 0.19
+        },
+        {
+          "data": "2026-11-23",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX7583",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX7583",
+          "valor": 0.26
+        },
+        {
+          "data": "2026-11-23",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX9598",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX9598",
+          "valor": 0.85
+        },
+        {
+          "data": "2026-11-23",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX8430",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX8430",
+          "valor": 0.23
+        },
+        {
+          "data": "2026-11-22",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX2740",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX2740",
+          "valor": 0.29
+        },
         {
           "data": "2026-11-21",
           "tipo": "Expense",
@@ -796,103 +1047,13 @@
           "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
           "descricao": "Wise Charges for: TRANSFER-XXXXXX5914",
           "valor": 0.21
-        },
-        {
-          "data": "2026-11-14",
-          "tipo": "Expense",
-          "fornecedor": "PARRILLA ALHAMBRA",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Custos de Evento e Espaço – Alimentação Board",
-          "descricao": "PARRILLA ALHAMBRA",
-          "valor": 6.09
-        },
-        {
-          "data": "2026-11-14",
-          "tipo": "Expense",
-          "fornecedor": "TRANSACTION FEE",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "TRANSACTION FEE",
-          "valor": 15.0
-        },
-        {
-          "data": "2026-11-14",
-          "tipo": "Expense",
-          "fornecedor": "Uber",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "UBER RIDES",
-          "valor": 33.31
-        },
-        {
-          "data": "2026-11-14",
-          "tipo": "Expense",
-          "fornecedor": "Uber",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "UBR* PENDING.UBER.COM",
-          "valor": 57.57
-        },
-        {
-          "data": "2026-11-14",
-          "tipo": "Expense",
-          "fornecedor": "BOLT.EU/B/XXXXXX1021",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "BOLT.EU/B/XXXXXX1021",
-          "valor": 38.65
-        },
-        {
-          "data": "2026-11-13",
-          "tipo": "Expense",
-          "fornecedor": "Uber",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "UBR* PENDING.UBER.COM",
-          "valor": 71.96
-        },
-        {
-          "data": "2026-11-13",
-          "tipo": "Expense",
-          "fornecedor": "BOLT.EU/B/XXXXXX1704",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "BOLT.EU/B/XXXXXX1704",
-          "valor": 40.97
-        },
-        {
-          "data": "2026-11-13",
-          "tipo": "Expense",
-          "fornecedor": "Uber",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "UBR* PENDING.UBER.COM",
-          "valor": 35.52
-        },
-        {
-          "data": "2026-11-13",
-          "tipo": "Expense",
-          "fornecedor": "BOLT.EU/B/XXXXXX1703",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "BOLT.EU/B/XXXXXX1703",
-          "valor": 22.1
-        },
-        {
-          "data": "2026-11-13",
-          "tipo": "Expense",
-          "fornecedor": "BOLT.EU/B/XXXXXX1626",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "BOLT.EU/B/XXXXXX1626",
-          "valor": 18.77
         }
       ],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-08T00:07:31.332842"
+      "atualizado_em": "2026-12-08T11:25:37.226115"
     },
     {
       "slug": "impacto-social",
@@ -1081,22 +1242,13 @@
           "categoria": "Viagens e Hospedagem – Board",
           "descricao": "Sent money to Clara Beatriz de Medeiros Saullu",
           "valor": 62.0
-        },
-        {
-          "data": "2026-11-15",
-          "tipo": "Expense",
-          "fornecedor": "BIOMED SCIENCE APP FEE AT",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Auxílios e Subsídios - Taxas Universitárias",
-          "descricao": "BIOMED SCIENCE APP FEE AT",
-          "valor": 85.0
         }
       ],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-08T00:07:31.332842"
+      "atualizado_em": "2026-12-08T11:25:37.226115"
     },
     {
       "slug": "presidência",
@@ -1290,103 +1442,13 @@
           "categoria": "Viagens e Hospedagem – Transporte Local Board",
           "descricao": "Sent money to Ana Laura Gandolfo Macedo (fee: 0.27 USD) 0.27",
           "valor": 93.34
-        },
-        {
-          "data": "2026-11-14",
-          "tipo": "Expense",
-          "fornecedor": "PARRILLA ALHAMBRA",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Custos de Evento e Espaço – Alimentação Board",
-          "descricao": "PARRILLA ALHAMBRA",
-          "valor": 6.09
-        },
-        {
-          "data": "2026-11-14",
-          "tipo": "Expense",
-          "fornecedor": "TRANSACTION FEE",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "TRANSACTION FEE",
-          "valor": 15.0
-        },
-        {
-          "data": "2026-11-14",
-          "tipo": "Expense",
-          "fornecedor": "Uber",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "UBER RIDES",
-          "valor": 33.31
-        },
-        {
-          "data": "2026-11-14",
-          "tipo": "Expense",
-          "fornecedor": "Uber",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "UBR* PENDING.UBER.COM",
-          "valor": 57.57
-        },
-        {
-          "data": "2026-11-14",
-          "tipo": "Expense",
-          "fornecedor": "BOLT.EU/B/XXXXXX1021",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "BOLT.EU/B/XXXXXX1021",
-          "valor": 38.65
-        },
-        {
-          "data": "2026-11-13",
-          "tipo": "Expense",
-          "fornecedor": "Uber",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "UBR* PENDING.UBER.COM",
-          "valor": 71.96
-        },
-        {
-          "data": "2026-11-13",
-          "tipo": "Expense",
-          "fornecedor": "BOLT.EU/B/XXXXXX1704",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "BOLT.EU/B/XXXXXX1704",
-          "valor": 40.97
-        },
-        {
-          "data": "2026-11-13",
-          "tipo": "Expense",
-          "fornecedor": "Uber",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "UBR* PENDING.UBER.COM",
-          "valor": 35.52
-        },
-        {
-          "data": "2026-11-13",
-          "tipo": "Expense",
-          "fornecedor": "BOLT.EU/B/XXXXXX1703",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "BOLT.EU/B/XXXXXX1703",
-          "valor": 22.1
-        },
-        {
-          "data": "2026-11-13",
-          "tipo": "Expense",
-          "fornecedor": "BOLT.EU/B/XXXXXX1626",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "BOLT.EU/B/XXXXXX1626",
-          "valor": 18.77
         }
       ],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-08T00:07:31.332842"
+      "atualizado_em": "2026-12-08T11:25:37.226115"
     },
     {
       "slug": "rede-brasa",
@@ -1487,7 +1549,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-08T00:07:31.332842"
+      "atualizado_em": "2026-12-08T11:25:37.226115"
     },
     {
       "slug": "relações-corporativas",
@@ -1610,8 +1672,8 @@
           "data": "2026-11-05",
           "vencimento": "2026-12-05",
           "total": 7500.0,
-          "emAberto": 7500.0,
-          "status": "Atrasado"
+          "emAberto": 0.0,
+          "status": "Pago"
         },
         {
           "id": "2084",
@@ -1622,8 +1684,8 @@
           "data": "2026-10-22",
           "vencimento": "2026-11-21",
           "total": 3000.0,
-          "emAberto": 3000.0,
-          "status": "Atrasado"
+          "emAberto": 0.0,
+          "status": "Pago"
         },
         {
           "id": "2083",
@@ -1682,8 +1744,8 @@
           "data": "2026-10-08",
           "vencimento": "2026-11-07",
           "total": 3600.0,
-          "emAberto": 3600.0,
-          "status": "Atrasado"
+          "emAberto": 0.0,
+          "status": "Pago"
         },
         {
           "id": "1939",
@@ -1766,8 +1828,8 @@
           "data": "2026-08-26",
           "vencimento": "2026-10-25",
           "total": 2850.0,
-          "emAberto": 2850.0,
-          "status": "Atrasado"
+          "emAberto": 0.0,
+          "status": "Pago"
         },
         {
           "id": "1744",
@@ -2059,9 +2121,9 @@
         }
       ],
       "receita_total": 598668.81,
-      "a_receber": 187022.0,
+      "a_receber": 170072.0,
       "parcerias_ativas": 41,
-      "atualizado_em": "2026-12-08T00:07:31.332842"
+      "atualizado_em": "2026-12-08T11:25:37.226115"
     },
     {
       "slug": "tecnologia",
@@ -2107,7 +2169,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-08T00:07:31.332842"
+      "atualizado_em": "2026-12-08T11:25:37.226115"
     }
   ]
 }
