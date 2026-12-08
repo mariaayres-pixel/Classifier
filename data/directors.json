@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-08T11:25:37.226115",
+  "gerado_em": "2026-12-08T22:42:51.012948",
   "periodo": {
     "inicio": "2026-01-01",
     "fim": "2026-12-08"
@@ -227,22 +227,13 @@
           "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
           "descricao": "Wise Charges for: TRANSFER-XXXXXX4763",
           "valor": 1.7
-        },
-        {
-          "data": "2026-11-15",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX5914",
-          "valor": 0.21
         }
       ],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-08T11:25:37.226115"
+      "atualizado_em": "2026-12-08T22:42:51.012948"
     },
     {
       "slug": "arrecadação",
@@ -263,7 +254,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-08T11:25:37.226115"
+      "atualizado_em": "2026-12-08T22:42:51.012948"
     },
     {
       "slug": "comunicação",
@@ -512,30 +503,21 @@
           "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
           "descricao": "Wise Charges for: TRANSFER-XXXXXX4763",
           "valor": 1.7
-        },
-        {
-          "data": "2026-11-15",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX5914",
-          "valor": 0.21
         }
       ],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-08T11:25:37.226115"
+      "atualizado_em": "2026-12-08T22:42:51.012948"
     },
     {
       "slug": "conferências",
       "nome": "Conferências",
       "orcamento": 125840.0,
-      "total_gasto": 66834.9,
-      "disponivel": 59005.1,
-      "percentual": 53.1,
+      "total_gasto": 89079.97,
+      "disponivel": 36760.03,
+      "percentual": 70.8,
       "categorias": [
         {
           "nome": "Custos de Evento e Espaço",
@@ -544,7 +526,7 @@
         },
         {
           "nome": "Custos de Evento e Espaço – Alimentação",
-          "gasto": 15630.48,
+          "gasto": 37875.55,
           "orcamento": 48750.0
         },
         {
@@ -609,6 +591,15 @@
         }
       ],
       "lancamentos": [
+        {
+          "data": "2026-12-01",
+          "tipo": "Expense",
+          "fornecedor": "EN TUS FOGONES SL",
+          "conta": "BUS COMPLETE CHK (5669) - 2",
+          "categoria": "Custos de Evento e Espaço – Alimentação",
+          "descricao": "ORIG CO NAME:Wise Ltd ORIG ID:XXXXXX3521 DESC DATE: CO ENTRY DESCR:TrnWise SEC:WEB TRACE#:XXXXXXXX3957733 EED:261201 IND ID:110534300 IND NAME:Brazilian Student Asso IATCV TRN: XXXXXX7733 TC",
+          "valor": 22245.07
+        },
         {
           "data": "2026-11-21",
           "tipo": "Expense",
@@ -677,7 +668,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-08T11:25:37.226115"
+      "atualizado_em": "2026-12-08T22:42:51.012948"
     },
     {
       "slug": "gente-&-gestão",
@@ -1038,22 +1029,13 @@
           "categoria": "Viagens e Hospedagem – Transporte Local Board",
           "descricao": "Sent money to Ana Laura Gandolfo Macedo (fee: 0.27 USD) 0.27",
           "valor": 93.34
-        },
-        {
-          "data": "2026-11-15",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX5914",
-          "valor": 0.21
         }
       ],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-08T11:25:37.226115"
+      "atualizado_em": "2026-12-08T22:42:51.012948"
     },
     {
       "slug": "impacto-social",
@@ -1248,7 +1230,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-08T11:25:37.226115"
+      "atualizado_em": "2026-12-08T22:42:51.012948"
     },
     {
       "slug": "presidência",
@@ -1448,7 +1430,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-08T11:25:37.226115"
+      "atualizado_em": "2026-12-08T22:42:51.012948"
     },
     {
       "slug": "rede-brasa",
@@ -1549,7 +1531,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-08T11:25:37.226115"
+      "atualizado_em": "2026-12-08T22:42:51.012948"
     },
     {
       "slug": "relações-corporativas",
@@ -2123,7 +2105,7 @@
       "receita_total": 598668.81,
       "a_receber": 170072.0,
       "parcerias_ativas": 41,
-      "atualizado_em": "2026-12-08T11:25:37.226115"
+      "atualizado_em": "2026-12-08T22:42:51.012948"
     },
     {
       "slug": "tecnologia",
@@ -2169,7 +2151,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-08T11:25:37.226115"
+      "atualizado_em": "2026-12-08T22:42:51.012948"
     }
   ]
 }
