@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-09T22:51:47.121980",
+  "gerado_em": "2026-12-10T10:54:58.687555",
   "periodo": {
     "inicio": "2026-01-01",
-    "fim": "2026-12-09"
+    "fim": "2026-12-10"
   },
   "diretores": [
     {
@@ -200,40 +200,13 @@
           "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
           "descricao": "Wise Charges for: TRANSFER-XXXXXX0203",
           "valor": 0.18
-        },
-        {
-          "data": "2026-11-16",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX4260",
-          "valor": 1.88
-        },
-        {
-          "data": "2026-11-16",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX3501",
-          "valor": 0.27
-        },
-        {
-          "data": "2026-11-16",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX4763",
-          "valor": 1.7
         }
       ],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-09T22:51:47.121980"
+      "atualizado_em": "2026-12-10T10:54:58.687555"
     },
     {
       "slug": "arrecadação",
@@ -254,7 +227,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-09T22:51:47.121980"
+      "atualizado_em": "2026-12-10T10:54:58.687555"
     },
     {
       "slug": "comunicação",
@@ -476,48 +449,21 @@
           "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
           "descricao": "Wise Charges for: TRANSFER-XXXXXX0203",
           "valor": 0.18
-        },
-        {
-          "data": "2026-11-16",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX4260",
-          "valor": 1.88
-        },
-        {
-          "data": "2026-11-16",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX3501",
-          "valor": 0.27
-        },
-        {
-          "data": "2026-11-16",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX4763",
-          "valor": 1.7
         }
       ],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-09T22:51:47.121980"
+      "atualizado_em": "2026-12-10T10:54:58.687555"
     },
     {
       "slug": "conferências",
       "nome": "Conferências",
       "orcamento": 125840.0,
-      "total_gasto": 89079.97,
-      "disponivel": 36760.03,
-      "percentual": 70.8,
+      "total_gasto": 89228.47,
+      "disponivel": 36611.53,
+      "percentual": 70.9,
       "categorias": [
         {
           "nome": "Custos de Evento e Espaço",
@@ -541,7 +487,7 @@
         },
         {
           "nome": "Materiais e Custos Operacionais",
-          "gasto": 238.06,
+          "gasto": 430.64,
           "orcamento": 3100.0
         },
         {
@@ -576,7 +522,7 @@
         },
         {
           "nome": "Viagens e Hospedagem – Hospedagem Palestrantes",
-          "gasto": 453.08,
+          "gasto": 409.0,
           "orcamento": 0.0
         },
         {
@@ -591,6 +537,15 @@
         }
       ],
       "lancamentos": [
+        {
+          "data": "2026-12-04",
+          "tipo": "Expense",
+          "fornecedor": "Zelle payment to                                             Luisa Ruas                                                 for                                                         \"Rede BRASA Ingressos para peca no Guthrie Theat\";          Conf# yg50hzv70",
+          "conta": "BRASA Checking (0511) - 1",
+          "categoria": "Reconhecimento e Premiações",
+          "descricao": "Zelle payment to                                             Luisa Ruas                                                 for                                                         \"Rede BRASA Ingressos para peca no Guthrie Theat\";          Conf# yg50hzv70",
+          "valor": 100.0
+        },
         {
           "data": "2026-12-01",
           "tipo": "Expense",
@@ -628,6 +583,15 @@
           "valor": 32.99
         },
         {
+          "data": "2026-11-19",
+          "tipo": "Expense",
+          "fornecedor": "Zelle payment to                                             WALTER NETO                                                Conf# yrpfriyp0",
+          "conta": "BRASA Checking (0511) - 1",
+          "categoria": "Materiais e Custos Operacionais",
+          "descricao": "Zelle payment to                                             WALTER NETO                                                Conf# yrpfriyp0",
+          "valor": 192.58
+        },
+        {
           "data": "2026-11-17",
           "tipo": "Expense",
           "fornecedor": "Sent money to Rafaella Ferreira de Souza (fee: 0.18 USD) 0.18",
@@ -635,40 +599,13 @@
           "categoria": "Viagens e Hospedagem – Transporte Local Board",
           "descricao": "Sent money to Rafaella Ferreira de Souza (fee: 0.18 USD) 0.18",
           "valor": 60.35
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "Zelle payment to                                             Sara Teoro de Morais                                       Conf# y8j60n8op",
-          "conta": "BRASA Checking (0511) - 1",
-          "categoria": "Materiais e Custos Operacionais",
-          "descricao": "Zelle payment to                                             Sara Teoro de Morais                                       Conf# y8j60n8op",
-          "valor": 132.65
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "Zelle payment to                                             Sara Teoro de Morais                                       Conf# yk2p3zq9t",
-          "conta": "BRASA Checking (0511) - 1",
-          "categoria": "Materiais e Custos Operacionais",
-          "descricao": "Zelle payment to                                             Sara Teoro de Morais                                       Conf# yk2p3zq9t",
-          "valor": 49.96
-        },
-        {
-          "data": "2026-11-16",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Ana Laura Gandolfo Macedo (fee: 0.27 USD) 0.27",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "Sent money to Ana Laura Gandolfo Macedo (fee: 0.27 USD) 0.27",
-          "valor": 93.34
         }
       ],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-09T22:51:47.121980"
+      "atualizado_em": "2026-12-10T10:54:58.687555"
     },
     {
       "slug": "gente-&-gestão",
@@ -966,93 +903,30 @@
           "categoria": "Viagens e Hospedagem – Board",
           "descricao": "Sent money to Paola Silva de Oliveira",
           "valor": 213.0
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "Zelle payment to                                             LAIS ANDERSON SEGURA                                       for                                                         \"Financial Aid BRASA Summit AM\";                            Conf# uzqfz8j8x",
-          "conta": "BRASA Checking (0511) - 1",
-          "categoria": "Viagens e Hospedagem – Board",
-          "descricao": "Zelle payment to                                             LAIS ANDERSON SEGURA                                       for                                                         \"Financial Aid BRASA Summit AM\";                            Conf# uzqfz8j8x",
-          "valor": 63.0
-        },
-        {
-          "data": "2026-11-16",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX4260",
-          "valor": 1.88
-        },
-        {
-          "data": "2026-11-16",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX3501",
-          "valor": 0.27
-        },
-        {
-          "data": "2026-11-16",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX4763",
-          "valor": 1.7
-        },
-        {
-          "data": "2026-11-16",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Domenica Augusta Corradi",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Board",
-          "descricao": "Sent money to Domenica Augusta Corradi",
-          "valor": 68.0
-        },
-        {
-          "data": "2026-11-16",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Clara Beatriz de Medeiros Saullu",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Board",
-          "descricao": "Sent money to Clara Beatriz de Medeiros Saullu",
-          "valor": 62.0
-        },
-        {
-          "data": "2026-11-16",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Ana Laura Gandolfo Macedo (fee: 0.27 USD) 0.27",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "Sent money to Ana Laura Gandolfo Macedo (fee: 0.27 USD) 0.27",
-          "valor": 93.34
         }
       ],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-09T22:51:47.121980"
+      "atualizado_em": "2026-12-10T10:54:58.687555"
     },
     {
       "slug": "impacto-social",
       "nome": "Impacto Social",
       "orcamento": 103025.0,
-      "total_gasto": 16312.7,
-      "disponivel": 86712.3,
-      "percentual": 15.8,
+      "total_gasto": 17188.8,
+      "disponivel": 85836.2,
+      "percentual": 16.7,
       "categorias": [
         {
           "nome": "Auxílios e Subsídios - Provas",
-          "gasto": 3335.84,
+          "gasto": 3586.94,
           "orcamento": 26765.0
         },
         {
           "nome": "Auxílios e Subsídios - Taxas Universitárias",
-          "gasto": 2415.38,
+          "gasto": 3040.38,
           "orcamento": 16770.0
         },
         {
@@ -1072,6 +946,87 @@
         }
       ],
       "lancamentos": [
+        {
+          "data": "2026-12-07",
+          "tipo": "Expense",
+          "fornecedor": "ETS TOEFL Services",
+          "conta": "E. DA CUNHA (5615) - 2",
+          "categoria": "Auxílios e Subsídios - Provas",
+          "descricao": "ETS TOEFL SERVICES",
+          "valor": 225.0
+        },
+        {
+          "data": "2026-12-07",
+          "tipo": "Expense",
+          "fornecedor": "UCSD GRADUATE DIVISION",
+          "conta": "E. DA CUNHA (5615) - 2",
+          "categoria": "Auxílios e Subsídios - Taxas Universitárias",
+          "descricao": "UCSD GRADUATE DIVISION",
+          "valor": 155.0
+        },
+        {
+          "data": "2026-12-04",
+          "tipo": "Expense",
+          "fornecedor": "Zelle payment to                                             Matheus Coutinho da Silva                                  for                                                         \"BRASA Financial Aid Application fee - VCUArts\";            Conf# vp5e2ydzh",
+          "conta": "BRASA Checking (0511) - 1",
+          "categoria": "Auxílios e Subsídios - Taxas Universitárias",
+          "descricao": "Zelle payment to                                             Matheus Coutinho da Silva                                  for                                                         \"BRASA Financial Aid Application fee - VCUArts\";            Conf# vp5e2ydzh",
+          "valor": 75.0
+        },
+        {
+          "data": "2026-12-04",
+          "tipo": "Expense",
+          "fornecedor": "Zelle payment to                                             Matheus Coutinho da Silva                                  for                                                         \"Financial Aid BRASA Application fee - UConn\";              Conf# tbx3uoad9",
+          "conta": "BRASA Checking (0511) - 1",
+          "categoria": "Auxílios e Subsídios - Taxas Universitárias",
+          "descricao": "Zelle payment to                                             Matheus Coutinho da Silva                                  for                                                         \"Financial Aid BRASA Application fee - UConn\";              Conf# tbx3uoad9",
+          "valor": 87.0
+        },
+        {
+          "data": "2026-12-03",
+          "tipo": "Expense",
+          "fornecedor": "Zelle payment to                                             Matheus Coutinho da Silva                                  for                                                         \"BRASA Application fee - Texas A&M\";                        Conf# vqkphnio3",
+          "conta": "BRASA Checking (0511) - 1",
+          "categoria": "Auxílios e Subsídios - Taxas Universitárias",
+          "descricao": "Zelle payment to                                             Matheus Coutinho da Silva                                  for                                                         \"BRASA Application fee - Texas A&M\";                        Conf# vqkphnio3",
+          "valor": 88.0
+        },
+        {
+          "data": "2026-12-01",
+          "tipo": "Expense",
+          "fornecedor": "ETS TOEFL Services",
+          "conta": "E. DA CUNHA (5615) - 2",
+          "categoria": "Auxílios e Subsídios - Provas",
+          "descricao": "ETS TOEFL SERVICES",
+          "valor": 26.1
+        },
+        {
+          "data": "2026-12-01",
+          "tipo": "Expense",
+          "fornecedor": "SBU APPLICATION FEES WEB",
+          "conta": "E. DA CUNHA (5615) - 2",
+          "categoria": "Auxílios e Subsídios - Taxas Universitárias",
+          "descricao": "SBU APPLICATION FEES WEB",
+          "valor": 100.0
+        },
+        {
+          "data": "2026-12-01",
+          "tipo": "Expense",
+          "fornecedor": "UOFA GRADUATE ESTORE",
+          "conta": "E. DA CUNHA (5615) - 2",
+          "categoria": "Auxílios e Subsídios - Taxas Universitárias",
+          "descricao": "UOFA GRADUATE ESTORE",
+          "valor": 90.0
+        },
+        {
+          "data": "2026-12-01",
+          "tipo": "Expense",
+          "fornecedor": "USF GRADUATE ADMISSION",
+          "conta": "E. DA CUNHA (5615) - 2",
+          "categoria": "Auxílios e Subsídios - Taxas Universitárias",
+          "descricao": "USF GRADUATE ADMISSION",
+          "valor": 30.0
+        },
         {
           "data": "2026-11-24",
           "tipo": "Expense",
@@ -1188,49 +1143,13 @@
           "categoria": "Viagens e Hospedagem – Board",
           "descricao": "Sent money to Paola Silva de Oliveira",
           "valor": 213.0
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "Zelle payment to                                             LAIS ANDERSON SEGURA                                       for                                                         \"Financial Aid BRASA Summit AM\";                            Conf# uzqfz8j8x",
-          "conta": "BRASA Checking (0511) - 1",
-          "categoria": "Viagens e Hospedagem – Board",
-          "descricao": "Zelle payment to                                             LAIS ANDERSON SEGURA                                       for                                                         \"Financial Aid BRASA Summit AM\";                            Conf# uzqfz8j8x",
-          "valor": 63.0
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "College Board",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Auxílios e Subsídios - Provas",
-          "descricao": "COLLEGEBOARD*SAT ONLN.",
-          "valor": 111.0
-        },
-        {
-          "data": "2026-11-16",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Domenica Augusta Corradi",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Board",
-          "descricao": "Sent money to Domenica Augusta Corradi",
-          "valor": 68.0
-        },
-        {
-          "data": "2026-11-16",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Clara Beatriz de Medeiros Saullu",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Board",
-          "descricao": "Sent money to Clara Beatriz de Medeiros Saullu",
-          "valor": 62.0
         }
       ],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-09T22:51:47.121980"
+      "atualizado_em": "2026-12-10T10:54:58.687555"
     },
     {
       "slug": "presidência",
@@ -1388,49 +1307,13 @@
           "categoria": "Viagens e Hospedagem – Board",
           "descricao": "Sent money to Paola Silva de Oliveira",
           "valor": 213.0
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "Zelle payment to                                             LAIS ANDERSON SEGURA                                       for                                                         \"Financial Aid BRASA Summit AM\";                            Conf# uzqfz8j8x",
-          "conta": "BRASA Checking (0511) - 1",
-          "categoria": "Viagens e Hospedagem – Board",
-          "descricao": "Zelle payment to                                             LAIS ANDERSON SEGURA                                       for                                                         \"Financial Aid BRASA Summit AM\";                            Conf# uzqfz8j8x",
-          "valor": 63.0
-        },
-        {
-          "data": "2026-11-16",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Domenica Augusta Corradi",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Board",
-          "descricao": "Sent money to Domenica Augusta Corradi",
-          "valor": 68.0
-        },
-        {
-          "data": "2026-11-16",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Clara Beatriz de Medeiros Saullu",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Board",
-          "descricao": "Sent money to Clara Beatriz de Medeiros Saullu",
-          "valor": 62.0
-        },
-        {
-          "data": "2026-11-16",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Ana Laura Gandolfo Macedo (fee: 0.27 USD) 0.27",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "Sent money to Ana Laura Gandolfo Macedo (fee: 0.27 USD) 0.27",
-          "valor": 93.34
         }
       ],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-09T22:51:47.121980"
+      "atualizado_em": "2026-12-10T10:54:58.687555"
     },
     {
       "slug": "rede-brasa",
@@ -1482,6 +1365,15 @@
           "valor": 122.0
         },
         {
+          "data": "2026-11-19",
+          "tipo": "Expense",
+          "fornecedor": "Zelle payment to                                             WALTER NETO                                                Conf# yrpfriyp0",
+          "conta": "BRASA Checking (0511) - 1",
+          "categoria": "Materiais e Custos Operacionais",
+          "descricao": "Zelle payment to                                             WALTER NETO                                                Conf# yrpfriyp0",
+          "valor": 192.58
+        },
+        {
           "data": "2026-11-17",
           "tipo": "Expense",
           "fornecedor": "Sent money to Linda Sofia Teles Brito",
@@ -1507,31 +1399,13 @@
           "categoria": "Viagens e Hospedagem",
           "descricao": "Sent money to Isabela Moraes Brasileiro Batista",
           "valor": 30.0
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "Zelle payment to                                             Sara Teoro de Morais                                       Conf# y8j60n8op",
-          "conta": "BRASA Checking (0511) - 1",
-          "categoria": "Materiais e Custos Operacionais",
-          "descricao": "Zelle payment to                                             Sara Teoro de Morais                                       Conf# y8j60n8op",
-          "valor": 132.65
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "Zelle payment to                                             Sara Teoro de Morais                                       Conf# yk2p3zq9t",
-          "conta": "BRASA Checking (0511) - 1",
-          "categoria": "Materiais e Custos Operacionais",
-          "descricao": "Zelle payment to                                             Sara Teoro de Morais                                       Conf# yk2p3zq9t",
-          "valor": 49.96
         }
       ],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-09T22:51:47.121980"
+      "atualizado_em": "2026-12-10T10:54:58.687555"
     },
     {
       "slug": "relações-corporativas",
@@ -1643,7 +1517,7 @@
           "vencimento": "2026-12-09",
           "total": 7890.0,
           "emAberto": 7890.0,
-          "status": "Pendente"
+          "status": "Atrasado"
         },
         {
           "id": "2111",
@@ -2105,7 +1979,7 @@
       "receita_total": 598668.81,
       "a_receber": 170072.0,
       "parcerias_ativas": 41,
-      "atualizado_em": "2026-12-09T22:51:47.121980"
+      "atualizado_em": "2026-12-10T10:54:58.687555"
     },
     {
       "slug": "tecnologia",
@@ -2151,7 +2025,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-09T22:51:47.121980"
+      "atualizado_em": "2026-12-10T10:54:58.687555"
     }
   ]
 }
