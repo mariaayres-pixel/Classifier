@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-10T10:54:58.687555",
+  "gerado_em": "2026-12-11T03:58:18.052948",
   "periodo": {
     "inicio": "2026-01-01",
-    "fim": "2026-12-10"
+    "fim": "2026-12-11"
   },
   "diretores": [
     {
@@ -30,6 +30,15 @@
         }
       ],
       "lancamentos": [
+        {
+          "data": "2026-12-10",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX2026",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX2026",
+          "valor": 0.85
+        },
         {
           "data": "2026-12-04",
           "tipo": "Expense",
@@ -206,7 +215,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-10T10:54:58.687555"
+      "atualizado_em": "2026-12-11T03:58:18.052948"
     },
     {
       "slug": "arrecadação",
@@ -227,7 +236,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-10T10:54:58.687555"
+      "atualizado_em": "2026-12-11T03:58:18.052948"
     },
     {
       "slug": "comunicação",
@@ -280,6 +289,15 @@
       ],
       "lancamentos": [
         {
+          "data": "2026-12-10",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX2026",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX2026",
+          "valor": 0.85
+        },
+        {
           "data": "2026-12-04",
           "tipo": "Expense",
           "fornecedor": "Wise Charges for: TRANSFER-XXXXXX9095",
@@ -455,7 +473,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-10T10:54:58.687555"
+      "atualizado_em": "2026-12-11T03:58:18.052948"
     },
     {
       "slug": "conferências",
@@ -605,7 +623,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-10T10:54:58.687555"
+      "atualizado_em": "2026-12-11T03:58:18.052948"
     },
     {
       "slug": "gente-&-gestão",
@@ -652,6 +670,15 @@
         }
       ],
       "lancamentos": [
+        {
+          "data": "2026-12-10",
+          "tipo": "Expense",
+          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX2026",
+          "conta": "WISE USD 5392",
+          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
+          "descricao": "Wise Charges for: TRANSFER-XXXXXX2026",
+          "valor": 0.85
+        },
         {
           "data": "2026-12-04",
           "tipo": "Expense",
@@ -894,22 +921,13 @@
           "categoria": "Viagens e Hospedagem – Transporte Local Board",
           "descricao": "Sent money to Rafaella Ferreira de Souza (fee: 0.18 USD) 0.18",
           "valor": 60.35
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Paola Silva de Oliveira",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Board",
-          "descricao": "Sent money to Paola Silva de Oliveira",
-          "valor": 213.0
         }
       ],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-10T10:54:58.687555"
+      "atualizado_em": "2026-12-11T03:58:18.052948"
     },
     {
       "slug": "impacto-social",
@@ -1134,22 +1152,13 @@
           "categoria": "Viagens e Hospedagem",
           "descricao": "Sent money to Isabela Moraes Brasileiro Batista",
           "valor": 30.0
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Paola Silva de Oliveira",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Board",
-          "descricao": "Sent money to Paola Silva de Oliveira",
-          "valor": 213.0
         }
       ],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-10T10:54:58.687555"
+      "atualizado_em": "2026-12-11T03:58:18.052948"
     },
     {
       "slug": "presidência",
@@ -1298,22 +1307,13 @@
           "categoria": "Viagens e Hospedagem",
           "descricao": "Sent money to Isabela Moraes Brasileiro Batista",
           "valor": 30.0
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Paola Silva de Oliveira",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Board",
-          "descricao": "Sent money to Paola Silva de Oliveira",
-          "valor": 213.0
         }
       ],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-10T10:54:58.687555"
+      "atualizado_em": "2026-12-11T03:58:18.052948"
     },
     {
       "slug": "rede-brasa",
@@ -1405,7 +1405,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-10T10:54:58.687555"
+      "atualizado_em": "2026-12-11T03:58:18.052948"
     },
     {
       "slug": "relações-corporativas",
@@ -1979,7 +1979,7 @@
       "receita_total": 598668.81,
       "a_receber": 170072.0,
       "parcerias_ativas": 41,
-      "atualizado_em": "2026-12-10T10:54:58.687555"
+      "atualizado_em": "2026-12-11T03:58:18.052948"
     },
     {
       "slug": "tecnologia",
@@ -2025,7 +2025,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-10T10:54:58.687555"
+      "atualizado_em": "2026-12-11T03:58:18.052948"
     }
   ]
 }
