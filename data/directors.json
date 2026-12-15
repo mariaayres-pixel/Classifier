@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-15T02:56:35.201516",
+  "gerado_em": "2026-12-15T22:26:31.783665",
   "periodo": {
     "inicio": "2026-01-01",
     "fim": "2026-12-15"
@@ -29,193 +29,12 @@
           "orcamento": 0.0
         }
       ],
-      "lancamentos": [
-        {
-          "data": "2026-12-10",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX2026",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX2026",
-          "valor": 0.85
-        },
-        {
-          "data": "2026-12-04",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX9095",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX9095",
-          "valor": 0.61
-        },
-        {
-          "data": "2026-12-04",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX4348",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX4348",
-          "valor": 0.14
-        },
-        {
-          "data": "2026-12-04",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX0768",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX0768",
-          "valor": 0.68
-        },
-        {
-          "data": "2026-12-03",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX7413",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX7413",
-          "valor": 0.71
-        },
-        {
-          "data": "2026-12-02",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX8567",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX8567",
-          "valor": 0.51
-        },
-        {
-          "data": "2026-12-01",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX4676",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX4676",
-          "valor": 0.65
-        },
-        {
-          "data": "2026-12-01",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX4645",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX4645",
-          "valor": 0.34
-        },
-        {
-          "data": "2026-11-26",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX1092",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX1092",
-          "valor": 0.66
-        },
-        {
-          "data": "2026-11-23",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX5487",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX5487",
-          "valor": 0.19
-        },
-        {
-          "data": "2026-11-23",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX7583",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX7583",
-          "valor": 0.26
-        },
-        {
-          "data": "2026-11-23",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX9598",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX9598",
-          "valor": 0.85
-        },
-        {
-          "data": "2026-11-23",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX8430",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX8430",
-          "valor": 0.23
-        },
-        {
-          "data": "2026-11-22",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX2740",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX2740",
-          "valor": 0.29
-        },
-        {
-          "data": "2026-11-21",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX5437",
-          "valor": 0.06
-        },
-        {
-          "data": "2026-11-20",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX1155",
-          "valor": 0.51
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX7054",
-          "valor": 7.28
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX0939",
-          "valor": 7.28
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX0299",
-          "valor": 0.85
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX0203",
-          "valor": 0.18
-        }
-      ],
+      "lancamentos": [],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-15T02:56:35.201516"
+      "atualizado_em": "2026-12-15T22:26:31.783665"
     },
     {
       "slug": "arrecadação",
@@ -236,7 +55,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-15T02:56:35.201516"
+      "atualizado_em": "2026-12-15T22:26:31.783665"
     },
     {
       "slug": "comunicação",
@@ -287,211 +106,12 @@
           "orcamento": 0.0
         }
       ],
-      "lancamentos": [
-        {
-          "data": "2026-12-10",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX2026",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX2026",
-          "valor": 0.85
-        },
-        {
-          "data": "2026-12-04",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX9095",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX9095",
-          "valor": 0.61
-        },
-        {
-          "data": "2026-12-04",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX4348",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX4348",
-          "valor": 0.14
-        },
-        {
-          "data": "2026-12-04",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX0768",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX0768",
-          "valor": 0.68
-        },
-        {
-          "data": "2026-12-03",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX7413",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX7413",
-          "valor": 0.71
-        },
-        {
-          "data": "2026-12-02",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX8567",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX8567",
-          "valor": 0.51
-        },
-        {
-          "data": "2026-12-01",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX4676",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX4676",
-          "valor": 0.65
-        },
-        {
-          "data": "2026-12-01",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX4645",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX4645",
-          "valor": 0.34
-        },
-        {
-          "data": "2026-11-27",
-          "tipo": "Expense",
-          "fornecedor": "CHECKCARD  1127 ANTHROPIC                                   SAN FRANCISCOCA XXXXXXXXXXXXXXX00324961 RECURRING           CKCD 5734 XXXXXXXXXX043053",
-          "conta": "BRASA Checking (0511) - 1",
-          "categoria": "Tecnologia e Software:Tecnologia e Software – Outros",
-          "descricao": "CHECKCARD  1127 ANTHROPIC                                   SAN FRANCISCOCA XXXXXXXXXXXXXXX00324961 RECURRING           CKCD 5734 XXXXXXXXXX043053",
-          "valor": 384.0
-        },
-        {
-          "data": "2026-11-26",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX1092",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX1092",
-          "valor": 0.66
-        },
-        {
-          "data": "2026-11-24",
-          "tipo": "Expense",
-          "fornecedor": "PURCHASE   1123 ANTHROPIC                                   ANTHROPIC.COMCA XXXXX3463XXXXXXXXXX6674                     CKCD 5734 XXXXXXXXXX043053",
-          "conta": "BRASA Checking (0511) - 1",
-          "categoria": "Tecnologia e Software:Tecnologia e Software – Outros",
-          "descricao": "PURCHASE   1123 ANTHROPIC                                   ANTHROPIC.COMCA XXXXX3463XXXXXXXXXX6674                     CKCD 5734 XXXXXXXXXX043053",
-          "valor": 4.02
-        },
-        {
-          "data": "2026-11-23",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX5487",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX5487",
-          "valor": 0.19
-        },
-        {
-          "data": "2026-11-23",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX7583",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX7583",
-          "valor": 0.26
-        },
-        {
-          "data": "2026-11-23",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX9598",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX9598",
-          "valor": 0.85
-        },
-        {
-          "data": "2026-11-23",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX8430",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX8430",
-          "valor": 0.23
-        },
-        {
-          "data": "2026-11-22",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX2740",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX2740",
-          "valor": 0.29
-        },
-        {
-          "data": "2026-11-21",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX5437",
-          "valor": 0.06
-        },
-        {
-          "data": "2026-11-20",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX1155",
-          "valor": 0.51
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX7054",
-          "valor": 7.28
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX0939",
-          "valor": 7.28
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX0299",
-          "valor": 0.85
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX0203",
-          "valor": 0.18
-        }
-      ],
+      "lancamentos": [],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-15T02:56:35.201516"
+      "atualizado_em": "2026-12-15T22:26:31.783665"
     },
     {
       "slug": "conferências",
@@ -572,76 +192,12 @@
           "orcamento": 0.0
         }
       ],
-      "lancamentos": [
-        {
-          "data": "2026-12-04",
-          "tipo": "Expense",
-          "fornecedor": "Zelle payment to                                             Luisa Ruas                                                 for                                                         \"Rede BRASA Ingressos para peca no Guthrie Theat\";          Conf# yg50hzv70",
-          "conta": "BRASA Checking (0511) - 1",
-          "categoria": "Reconhecimento e Premiações",
-          "descricao": "Zelle payment to                                             Luisa Ruas                                                 for                                                         \"Rede BRASA Ingressos para peca no Guthrie Theat\";          Conf# yg50hzv70",
-          "valor": 100.0
-        },
-        {
-          "data": "2026-12-01",
-          "tipo": "Expense",
-          "fornecedor": "EN TUS FOGONES SL",
-          "conta": "BUS COMPLETE CHK (5669) - 2",
-          "categoria": "Custos de Evento e Espaço – Alimentação",
-          "descricao": "ORIG CO NAME:Wise Ltd ORIG ID:XXXXXX3521 DESC DATE: CO ENTRY DESCR:TrnWise SEC:WEB TRACE#:XXXXXXXX3957733 EED:261201 IND ID:110534300 IND NAME:Brazilian Student Asso IATCV TRN: XXXXXX7733 TC",
-          "valor": 22245.07
-        },
-        {
-          "data": "2026-11-21",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Anita Villa Verde Rutman (fee: 0.06 USD) 0.06",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "Sent money to Anita Villa Verde Rutman (fee: 0.06 USD) 0.06",
-          "valor": 19.63
-        },
-        {
-          "data": "2026-11-20",
-          "tipo": "Expense",
-          "fornecedor": "Zelle payment to                                             Andre Hiroki                                               for                                                         \"Reembolso Transporte BRASA Summit EU\";                     Conf# zbclutg71",
-          "conta": "BRASA Checking (0511) - 1",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "Zelle payment to                                             Andre Hiroki                                               for                                                         \"Reembolso Transporte BRASA Summit EU\";                     Conf# zbclutg71",
-          "valor": 116.85
-        },
-        {
-          "data": "2026-11-20",
-          "tipo": "Expense",
-          "fornecedor": "Zelle payment to                                             EDUARDA DE CASTILHO                                        for                                                         \"Reembolso Uber Coquetel BRASA Summit AM\";                  Conf# tbzmy480k",
-          "conta": "BRASA Checking (0511) - 1",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "Zelle payment to                                             EDUARDA DE CASTILHO                                        for                                                         \"Reembolso Uber Coquetel BRASA Summit AM\";                  Conf# tbzmy480k",
-          "valor": 32.99
-        },
-        {
-          "data": "2026-11-19",
-          "tipo": "Expense",
-          "fornecedor": "Zelle payment to                                             WALTER NETO                                                Conf# yrpfriyp0",
-          "conta": "BRASA Checking (0511) - 1",
-          "categoria": "Materiais e Custos Operacionais",
-          "descricao": "Zelle payment to                                             WALTER NETO                                                Conf# yrpfriyp0",
-          "valor": 192.58
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Rafaella Ferreira de Souza (fee: 0.18 USD) 0.18",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "Sent money to Rafaella Ferreira de Souza (fee: 0.18 USD) 0.18",
-          "valor": 60.35
-        }
-      ],
+      "lancamentos": [],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-15T02:56:35.201516"
+      "atualizado_em": "2026-12-15T22:26:31.783665"
     },
     {
       "slug": "gente-&-gestão",
@@ -687,265 +243,12 @@
           "orcamento": 8600.0
         }
       ],
-      "lancamentos": [
-        {
-          "data": "2026-12-10",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX2026",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX2026",
-          "valor": 0.85
-        },
-        {
-          "data": "2026-12-04",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX9095",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX9095",
-          "valor": 0.61
-        },
-        {
-          "data": "2026-12-04",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX4348",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX4348",
-          "valor": 0.14
-        },
-        {
-          "data": "2026-12-04",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX0768",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX0768",
-          "valor": 0.68
-        },
-        {
-          "data": "2026-12-03",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX7413",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX7413",
-          "valor": 0.71
-        },
-        {
-          "data": "2026-12-02",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX8567",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX8567",
-          "valor": 0.51
-        },
-        {
-          "data": "2026-12-01",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX4676",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX4676",
-          "valor": 0.65
-        },
-        {
-          "data": "2026-12-01",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX4645",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX4645",
-          "valor": 0.34
-        },
-        {
-          "data": "2026-11-26",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX1092",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX1092",
-          "valor": 0.66
-        },
-        {
-          "data": "2026-11-23",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX5487",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX5487",
-          "valor": 0.19
-        },
-        {
-          "data": "2026-11-23",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX7583",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX7583",
-          "valor": 0.26
-        },
-        {
-          "data": "2026-11-23",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX9598",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX9598",
-          "valor": 0.85
-        },
-        {
-          "data": "2026-11-23",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX8430",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX8430",
-          "valor": 0.23
-        },
-        {
-          "data": "2026-11-22",
-          "tipo": "Expense",
-          "fornecedor": "Wise Charges for: TRANSFER-XXXXXX2740",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX2740",
-          "valor": 0.29
-        },
-        {
-          "data": "2026-11-21",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX5437",
-          "valor": 0.06
-        },
-        {
-          "data": "2026-11-21",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Anita Villa Verde Rutman (fee: 0.06 USD) 0.06",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "Sent money to Anita Villa Verde Rutman (fee: 0.06 USD) 0.06",
-          "valor": 19.63
-        },
-        {
-          "data": "2026-11-20",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX1155",
-          "valor": 0.51
-        },
-        {
-          "data": "2026-11-20",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Victoria Lopes Rocha",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Board",
-          "descricao": "Sent money to Victoria Lopes Rocha",
-          "valor": 97.0
-        },
-        {
-          "data": "2026-11-20",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Isabela dos Santos Barcelos",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Board",
-          "descricao": "Sent money to Isabela dos Santos Barcelos",
-          "valor": 236.0
-        },
-        {
-          "data": "2026-11-20",
-          "tipo": "Expense",
-          "fornecedor": "Zelle payment to                                             Andre Hiroki                                               for                                                         \"Reembolso Transporte BRASA Summit EU\";                     Conf# zbclutg71",
-          "conta": "BRASA Checking (0511) - 1",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "Zelle payment to                                             Andre Hiroki                                               for                                                         \"Reembolso Transporte BRASA Summit EU\";                     Conf# zbclutg71",
-          "valor": 116.85
-        },
-        {
-          "data": "2026-11-20",
-          "tipo": "Expense",
-          "fornecedor": "Zelle payment to                                             EDUARDA DE CASTILHO                                        for                                                         \"Reembolso Uber Coquetel BRASA Summit AM\";                  Conf# tbzmy480k",
-          "conta": "BRASA Checking (0511) - 1",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "Zelle payment to                                             EDUARDA DE CASTILHO                                        for                                                         \"Reembolso Uber Coquetel BRASA Summit AM\";                  Conf# tbzmy480k",
-          "valor": 32.99
-        },
-        {
-          "data": "2026-11-19",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Laura Oliveira De Carvalho",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Board",
-          "descricao": "Sent money to Laura Oliveira De Carvalho",
-          "valor": 153.0
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX7054",
-          "valor": 7.28
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX0939",
-          "valor": 7.28
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX0299",
-          "valor": 0.85
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "Wise",
-          "conta": "WISE USD 5392",
-          "categoria": "Despesas Administrativas:Despesas Administrativas – Taxas Bancárias",
-          "descricao": "Wise Charges for: TRANSFER-XXXXXX0203",
-          "valor": 0.18
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Julia Castilho de Meireles (fee: 7.28 USD) 7.28",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Board",
-          "descricao": "Sent money to Julia Castilho de Meireles (fee: 7.28 USD) 7.28",
-          "valor": 188.0
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Rafaella Ferreira de Souza (fee: 0.18 USD) 0.18",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "Sent money to Rafaella Ferreira de Souza (fee: 0.18 USD) 0.18",
-          "valor": 60.35
-        }
-      ],
+      "lancamentos": [],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-15T02:56:35.201516"
+      "atualizado_em": "2026-12-15T22:26:31.783665"
     },
     {
       "slug": "impacto-social",
@@ -981,175 +284,12 @@
           "orcamento": 2400.0
         }
       ],
-      "lancamentos": [
-        {
-          "data": "2026-12-07",
-          "tipo": "Expense",
-          "fornecedor": "ETS TOEFL Services",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Auxílios e Subsídios - Provas",
-          "descricao": "ETS TOEFL SERVICES",
-          "valor": 225.0
-        },
-        {
-          "data": "2026-12-07",
-          "tipo": "Expense",
-          "fornecedor": "UCSD GRADUATE DIVISION",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Auxílios e Subsídios - Taxas Universitárias",
-          "descricao": "UCSD GRADUATE DIVISION",
-          "valor": 155.0
-        },
-        {
-          "data": "2026-12-04",
-          "tipo": "Expense",
-          "fornecedor": "Zelle payment to                                             Matheus Coutinho da Silva                                  for                                                         \"BRASA Financial Aid Application fee - VCUArts\";            Conf# vp5e2ydzh",
-          "conta": "BRASA Checking (0511) - 1",
-          "categoria": "Auxílios e Subsídios - Taxas Universitárias",
-          "descricao": "Zelle payment to                                             Matheus Coutinho da Silva                                  for                                                         \"BRASA Financial Aid Application fee - VCUArts\";            Conf# vp5e2ydzh",
-          "valor": 75.0
-        },
-        {
-          "data": "2026-12-04",
-          "tipo": "Expense",
-          "fornecedor": "Zelle payment to                                             Matheus Coutinho da Silva                                  for                                                         \"Financial Aid BRASA Application fee - UConn\";              Conf# tbx3uoad9",
-          "conta": "BRASA Checking (0511) - 1",
-          "categoria": "Auxílios e Subsídios - Taxas Universitárias",
-          "descricao": "Zelle payment to                                             Matheus Coutinho da Silva                                  for                                                         \"Financial Aid BRASA Application fee - UConn\";              Conf# tbx3uoad9",
-          "valor": 87.0
-        },
-        {
-          "data": "2026-12-03",
-          "tipo": "Expense",
-          "fornecedor": "Zelle payment to                                             Matheus Coutinho da Silva                                  for                                                         \"BRASA Application fee - Texas A&M\";                        Conf# vqkphnio3",
-          "conta": "BRASA Checking (0511) - 1",
-          "categoria": "Auxílios e Subsídios - Taxas Universitárias",
-          "descricao": "Zelle payment to                                             Matheus Coutinho da Silva                                  for                                                         \"BRASA Application fee - Texas A&M\";                        Conf# vqkphnio3",
-          "valor": 88.0
-        },
-        {
-          "data": "2026-12-01",
-          "tipo": "Expense",
-          "fornecedor": "ETS TOEFL Services",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Auxílios e Subsídios - Provas",
-          "descricao": "ETS TOEFL SERVICES",
-          "valor": 26.1
-        },
-        {
-          "data": "2026-12-01",
-          "tipo": "Expense",
-          "fornecedor": "SBU APPLICATION FEES WEB",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Auxílios e Subsídios - Taxas Universitárias",
-          "descricao": "SBU APPLICATION FEES WEB",
-          "valor": 100.0
-        },
-        {
-          "data": "2026-12-01",
-          "tipo": "Expense",
-          "fornecedor": "UOFA GRADUATE ESTORE",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Auxílios e Subsídios - Taxas Universitárias",
-          "descricao": "UOFA GRADUATE ESTORE",
-          "valor": 90.0
-        },
-        {
-          "data": "2026-12-01",
-          "tipo": "Expense",
-          "fornecedor": "USF GRADUATE ADMISSION",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Auxílios e Subsídios - Taxas Universitárias",
-          "descricao": "USF GRADUATE ADMISSION",
-          "valor": 30.0
-        },
-        {
-          "data": "2026-11-24",
-          "tipo": "Expense",
-          "fornecedor": "College Board",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Auxílios e Subsídios - Taxas Universitárias",
-          "descricao": "COLLEGEBOARD*SAT ONLN.",
-          "valor": 149.0
-        },
-        {
-          "data": "2026-11-24",
-          "tipo": "Expense",
-          "fornecedor": "College Board",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Auxílios e Subsídios - Taxas Universitárias",
-          "descricao": "Collegeboard*Profile",
-          "valor": 25.0
-        },
-        {
-          "data": "2026-11-20",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Victoria Lopes Rocha",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Board",
-          "descricao": "Sent money to Victoria Lopes Rocha",
-          "valor": 97.0
-        },
-        {
-          "data": "2026-11-20",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Isabela dos Santos Barcelos",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Board",
-          "descricao": "Sent money to Isabela dos Santos Barcelos",
-          "valor": 236.0
-        },
-        {
-          "data": "2026-11-20",
-          "tipo": "Expense",
-          "fornecedor": "ETS TOEFL Services",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Auxílios e Subsídios - Provas",
-          "descricao": "ETS TOEFL SERVICES",
-          "valor": 225.0
-        },
-        {
-          "data": "2026-11-20",
-          "tipo": "Expense",
-          "fornecedor": "ETS TOEFL Services",
-          "conta": "E. DA CUNHA (5615) - 2",
-          "categoria": "Auxílios e Subsídios - Provas",
-          "descricao": "ETS TOEFL SERVICES",
-          "valor": 225.0
-        },
-        {
-          "data": "2026-11-19",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Laura Oliveira De Carvalho",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Board",
-          "descricao": "Sent money to Laura Oliveira De Carvalho",
-          "valor": 153.0
-        },
-        {
-          "data": "2026-11-19",
-          "tipo": "Expense",
-          "fornecedor": "Zelle payment to                                             IDERLAN FERREIRA                                           for                                                         \"Financial Aid BRASA Summit AM\";                            Conf# stiu2mnae",
-          "conta": "BRASA Checking (0511) - 1",
-          "categoria": "Viagens e Hospedagem",
-          "descricao": "Zelle payment to                                             IDERLAN FERREIRA                                           for                                                         \"Financial Aid BRASA Summit AM\";                            Conf# stiu2mnae",
-          "valor": 122.0
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Julia Castilho de Meireles (fee: 7.28 USD) 7.28",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Board",
-          "descricao": "Sent money to Julia Castilho de Meireles (fee: 7.28 USD) 7.28",
-          "valor": 188.0
-        }
-      ],
+      "lancamentos": [],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-15T02:56:35.201516"
+      "atualizado_em": "2026-12-15T22:26:31.783665"
     },
     {
       "slug": "presidência",
@@ -1190,94 +330,12 @@
           "orcamento": 0.0
         }
       ],
-      "lancamentos": [
-        {
-          "data": "2026-11-21",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Anita Villa Verde Rutman (fee: 0.06 USD) 0.06",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "Sent money to Anita Villa Verde Rutman (fee: 0.06 USD) 0.06",
-          "valor": 19.63
-        },
-        {
-          "data": "2026-11-20",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Victoria Lopes Rocha",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Board",
-          "descricao": "Sent money to Victoria Lopes Rocha",
-          "valor": 97.0
-        },
-        {
-          "data": "2026-11-20",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Isabela dos Santos Barcelos",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Board",
-          "descricao": "Sent money to Isabela dos Santos Barcelos",
-          "valor": 236.0
-        },
-        {
-          "data": "2026-11-20",
-          "tipo": "Expense",
-          "fornecedor": "Zelle payment to                                             Andre Hiroki                                               for                                                         \"Reembolso Transporte BRASA Summit EU\";                     Conf# zbclutg71",
-          "conta": "BRASA Checking (0511) - 1",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "Zelle payment to                                             Andre Hiroki                                               for                                                         \"Reembolso Transporte BRASA Summit EU\";                     Conf# zbclutg71",
-          "valor": 116.85
-        },
-        {
-          "data": "2026-11-20",
-          "tipo": "Expense",
-          "fornecedor": "Zelle payment to                                             EDUARDA DE CASTILHO                                        for                                                         \"Reembolso Uber Coquetel BRASA Summit AM\";                  Conf# tbzmy480k",
-          "conta": "BRASA Checking (0511) - 1",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "Zelle payment to                                             EDUARDA DE CASTILHO                                        for                                                         \"Reembolso Uber Coquetel BRASA Summit AM\";                  Conf# tbzmy480k",
-          "valor": 32.99
-        },
-        {
-          "data": "2026-11-19",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Laura Oliveira De Carvalho",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Board",
-          "descricao": "Sent money to Laura Oliveira De Carvalho",
-          "valor": 153.0
-        },
-        {
-          "data": "2026-11-19",
-          "tipo": "Expense",
-          "fornecedor": "Zelle payment to                                             IDERLAN FERREIRA                                           for                                                         \"Financial Aid BRASA Summit AM\";                            Conf# stiu2mnae",
-          "conta": "BRASA Checking (0511) - 1",
-          "categoria": "Viagens e Hospedagem",
-          "descricao": "Zelle payment to                                             IDERLAN FERREIRA                                           for                                                         \"Financial Aid BRASA Summit AM\";                            Conf# stiu2mnae",
-          "valor": 122.0
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Julia Castilho de Meireles (fee: 7.28 USD) 7.28",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Board",
-          "descricao": "Sent money to Julia Castilho de Meireles (fee: 7.28 USD) 7.28",
-          "valor": 188.0
-        },
-        {
-          "data": "2026-11-17",
-          "tipo": "Expense",
-          "fornecedor": "Sent money to Rafaella Ferreira de Souza (fee: 0.18 USD) 0.18",
-          "conta": "WISE USD 5392",
-          "categoria": "Viagens e Hospedagem – Transporte Local Board",
-          "descricao": "Sent money to Rafaella Ferreira de Souza (fee: 0.18 USD) 0.18",
-          "valor": 60.35
-        }
-      ],
+      "lancamentos": [],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-15T02:56:35.201516"
+      "atualizado_em": "2026-12-15T22:26:31.783665"
     },
     {
       "slug": "rede-brasa",
@@ -1318,31 +376,12 @@
           "orcamento": 600.0
         }
       ],
-      "lancamentos": [
-        {
-          "data": "2026-11-19",
-          "tipo": "Expense",
-          "fornecedor": "Zelle payment to                                             IDERLAN FERREIRA                                           for                                                         \"Financial Aid BRASA Summit AM\";                            Conf# stiu2mnae",
-          "conta": "BRASA Checking (0511) - 1",
-          "categoria": "Viagens e Hospedagem",
-          "descricao": "Zelle payment to                                             IDERLAN FERREIRA                                           for                                                         \"Financial Aid BRASA Summit AM\";                            Conf# stiu2mnae",
-          "valor": 122.0
-        },
-        {
-          "data": "2026-11-19",
-          "tipo": "Expense",
-          "fornecedor": "Zelle payment to                                             WALTER NETO                                                Conf# yrpfriyp0",
-          "conta": "BRASA Checking (0511) - 1",
-          "categoria": "Materiais e Custos Operacionais",
-          "descricao": "Zelle payment to                                             WALTER NETO                                                Conf# yrpfriyp0",
-          "valor": 192.58
-        }
-      ],
+      "lancamentos": [],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-15T02:56:35.201516"
+      "atualizado_em": "2026-12-15T22:26:31.783665"
     },
     {
       "slug": "relações-corporativas",
@@ -1916,7 +955,7 @@
       "receita_total": 598668.81,
       "a_receber": 170072.0,
       "parcerias_ativas": 41,
-      "atualizado_em": "2026-12-15T02:56:35.201516"
+      "atualizado_em": "2026-12-15T22:26:31.783665"
     },
     {
       "slug": "tecnologia",
@@ -1957,40 +996,12 @@
           "orcamento": 4200.0
         }
       ],
-      "lancamentos": [
-        {
-          "data": "2026-12-03",
-          "tipo": "Expense",
-          "fornecedor": "Amazon",
-          "conta": "BRASA Checking (0511) - 1",
-          "categoria": "Tecnologia e Software:Tecnologia e Software – AWS",
-          "descricao": "PURCHASE   1202 Amazon web services                         aws.amazon.coWA XXXXX1663XXXXXXXXXX2962                     CKCD 4816 XXXXXXXXXX043053",
-          "valor": 5.02
-        },
-        {
-          "data": "2026-11-27",
-          "tipo": "Expense",
-          "fornecedor": "CHECKCARD  1127 ANTHROPIC                                   SAN FRANCISCOCA XXXXXXXXXXXXXXX00324961 RECURRING           CKCD 5734 XXXXXXXXXX043053",
-          "conta": "BRASA Checking (0511) - 1",
-          "categoria": "Tecnologia e Software:Tecnologia e Software – Outros",
-          "descricao": "CHECKCARD  1127 ANTHROPIC                                   SAN FRANCISCOCA XXXXXXXXXXXXXXX00324961 RECURRING           CKCD 5734 XXXXXXXXXX043053",
-          "valor": 384.0
-        },
-        {
-          "data": "2026-11-24",
-          "tipo": "Expense",
-          "fornecedor": "PURCHASE   1123 ANTHROPIC                                   ANTHROPIC.COMCA XXXXX3463XXXXXXXXXX6674                     CKCD 5734 XXXXXXXXXX043053",
-          "conta": "BRASA Checking (0511) - 1",
-          "categoria": "Tecnologia e Software:Tecnologia e Software – Outros",
-          "descricao": "PURCHASE   1123 ANTHROPIC                                   ANTHROPIC.COMCA XXXXX3463XXXXXXXXXX6674                     CKCD 5734 XXXXXXXXXX043053",
-          "valor": 4.02
-        }
-      ],
+      "lancamentos": [],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-15T02:56:35.201516"
+      "atualizado_em": "2026-12-15T22:26:31.783665"
     }
   ]
 }
