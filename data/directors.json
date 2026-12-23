@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-23T19:23:01.864146",
+  "gerado_em": "2026-12-23T23:53:32.333948",
   "periodo": {
     "inicio": "2026-01-01",
     "fim": "2026-12-23"
@@ -34,7 +34,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-23T19:23:01.864146"
+      "atualizado_em": "2026-12-23T23:53:32.333948"
     },
     {
       "slug": "arrecadação",
@@ -55,7 +55,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-23T19:23:01.864146"
+      "atualizado_em": "2026-12-23T23:53:32.333948"
     },
     {
       "slug": "comunicação",
@@ -111,7 +111,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-23T19:23:01.864146"
+      "atualizado_em": "2026-12-23T23:53:32.333948"
     },
     {
       "slug": "conferências",
@@ -197,7 +197,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-23T19:23:01.864146"
+      "atualizado_em": "2026-12-23T23:53:32.333948"
     },
     {
       "slug": "gente-&-gestão",
@@ -248,7 +248,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-23T19:23:01.864146"
+      "atualizado_em": "2026-12-23T23:53:32.333948"
     },
     {
       "slug": "impacto-social",
@@ -289,7 +289,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-23T19:23:01.864146"
+      "atualizado_em": "2026-12-23T23:53:32.333948"
     },
     {
       "slug": "presidência",
@@ -335,7 +335,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-23T19:23:01.864146"
+      "atualizado_em": "2026-12-23T23:53:32.333948"
     },
     {
       "slug": "rede-brasa",
@@ -381,7 +381,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-23T19:23:01.864146"
+      "atualizado_em": "2026-12-23T23:53:32.333948"
     },
     {
       "slug": "relações-corporativas",
@@ -955,7 +955,7 @@
       "receita_total": 598668.81,
       "a_receber": 170072.0,
       "parcerias_ativas": 41,
-      "atualizado_em": "2026-12-23T19:23:01.864146"
+      "atualizado_em": "2026-12-23T23:53:32.333948"
     },
     {
       "slug": "tecnologia",
@@ -1001,7 +1001,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-23T19:23:01.864146"
+      "atualizado_em": "2026-12-23T23:53:32.333948"
     }
   ]
 }
