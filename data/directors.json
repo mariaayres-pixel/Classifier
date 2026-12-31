@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-30T19:58:14.596915",
+  "gerado_em": "2026-12-31T00:51:58.988819",
   "periodo": {
     "inicio": "2026-01-01",
-    "fim": "2026-12-30"
+    "fim": "2026-12-31"
   },
   "diretores": [
     {
@@ -34,7 +34,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-30T19:58:14.596915"
+      "atualizado_em": "2026-12-31T00:51:58.988819"
     },
     {
       "slug": "arrecadação",
@@ -55,7 +55,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-30T19:58:14.596915"
+      "atualizado_em": "2026-12-31T00:51:58.988819"
     },
     {
       "slug": "comunicação",
@@ -111,7 +111,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-30T19:58:14.596915"
+      "atualizado_em": "2026-12-31T00:51:58.988819"
     },
     {
       "slug": "conferências",
@@ -197,7 +197,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-30T19:58:14.596915"
+      "atualizado_em": "2026-12-31T00:51:58.988819"
     },
     {
       "slug": "gente-&-gestão",
@@ -248,7 +248,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-30T19:58:14.596915"
+      "atualizado_em": "2026-12-31T00:51:58.988819"
     },
     {
       "slug": "impacto-social",
@@ -289,7 +289,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-30T19:58:14.596915"
+      "atualizado_em": "2026-12-31T00:51:58.988819"
     },
     {
       "slug": "presidência",
@@ -335,15 +335,15 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-30T19:58:14.596915"
+      "atualizado_em": "2026-12-31T00:51:58.988819"
     },
     {
       "slug": "rede-brasa",
       "nome": "Rede BRASA",
       "orcamento": 8782.97,
-      "total_gasto": 3512.71,
-      "disponivel": 5270.26,
-      "percentual": 40.0,
+      "total_gasto": 3562.57,
+      "disponivel": 5220.4,
+      "percentual": 40.6,
       "categorias": [
         {
           "nome": "Materiais e Custos Operacionais",
@@ -372,7 +372,7 @@
         },
         {
           "nome": "Viagens e Hospedagem",
-          "gasto": 742.99,
+          "gasto": 792.85,
           "orcamento": 600.0
         }
       ],
@@ -381,7 +381,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-30T19:58:14.596915"
+      "atualizado_em": "2026-12-31T00:51:58.988819"
     },
     {
       "slug": "relações-corporativas",
@@ -955,7 +955,7 @@
       "receita_total": 598668.81,
       "a_receber": 170072.0,
       "parcerias_ativas": 41,
-      "atualizado_em": "2026-12-30T19:58:14.596915"
+      "atualizado_em": "2026-12-31T00:51:58.988819"
     },
     {
       "slug": "tecnologia",
@@ -1001,7 +1001,7 @@
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-30T19:58:14.596915"
+      "atualizado_em": "2026-12-31T00:51:58.988819"
     }
   ]
 }
