@@ -1,1007 +1,159 @@
 {
-  "gerado_em": "2026-12-31T21:37:52.932659",
+  "gerado_em": "2027-01-01T02:17:57.343653",
   "periodo": {
-    "inicio": "2026-01-01",
-    "fim": "2026-12-31"
+    "inicio": "2027-01-01",
+    "fim": "2027-01-01"
   },
   "diretores": [
     {
       "slug": "administrativo",
       "nome": "Administrativo",
-      "orcamento": 18460.73,
-      "total_gasto": 3480.52,
-      "disponivel": 14980.21,
-      "percentual": 18.9,
-      "categorias": [
-        {
-          "nome": "Despesas Administrativas – Contabilidade",
-          "gasto": 3061.83,
-          "orcamento": 6245.28
-        },
-        {
-          "nome": "Despesas Administrativas – Taxas Bancárias",
-          "gasto": 118.69,
-          "orcamento": 0.0
-        },
-        {
-          "nome": "Despesas Administrativas – Taxas Bancárias (2)",
-          "gasto": 300.0,
-          "orcamento": 0.0
-        }
-      ],
+      "orcamento": 0.0,
+      "total_gasto": 0,
+      "disponivel": 0.0,
+      "percentual": 0,
+      "categorias": [],
       "lancamentos": [],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-31T21:37:52.932659"
+      "atualizado_em": "2027-01-01T02:17:57.343653"
     },
     {
       "slug": "arrecadação",
       "nome": "Arrecadação",
-      "orcamento": 2874.0,
-      "total_gasto": 203.91,
-      "disponivel": 2670.09,
-      "percentual": 7.1,
-      "categorias": [
-        {
-          "nome": "Despesas Administrativas",
-          "gasto": 203.91,
-          "orcamento": 0.0
-        }
-      ],
+      "orcamento": 0.0,
+      "total_gasto": 0,
+      "disponivel": 0.0,
+      "percentual": 0,
+      "categorias": [],
       "lancamentos": [],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-31T21:37:52.932659"
+      "atualizado_em": "2027-01-01T02:17:57.343653"
     },
     {
       "slug": "comunicação",
       "nome": "Comunicação",
-      "orcamento": 9855.0,
-      "total_gasto": 25032.13,
+      "orcamento": 0.0,
+      "total_gasto": 0,
       "disponivel": 0.0,
-      "percentual": 254.0,
-      "categorias": [
-        {
-          "nome": "Custos de Evento e Espaço – Locação",
-          "gasto": 20000.0,
-          "orcamento": 0.0
-        },
-        {
-          "nome": "Despesas Administrativas – Taxas Administrativas",
-          "gasto": 3.0,
-          "orcamento": 0.0
-        },
-        {
-          "nome": "Despesas Administrativas – Taxas Bancárias",
-          "gasto": 1.16,
-          "orcamento": 0.0
-        },
-        {
-          "nome": "Marketing e Comunicação – Anúncios",
-          "gasto": 953.4,
-          "orcamento": 830.0
-        },
-        {
-          "nome": "Marketing e Comunicação – Sites",
-          "gasto": 1094.82,
-          "orcamento": 510.0
-        },
-        {
-          "nome": "Marketing e Comunicação – Videomaker",
-          "gasto": 2716.48,
-          "orcamento": 6340.0
-        },
-        {
-          "nome": "Tecnologia e Software – Adobe etc.",
-          "gasto": 254.28,
-          "orcamento": 0.0
-        },
-        {
-          "nome": "Tecnologia e Software – Outros",
-          "gasto": 8.99,
-          "orcamento": 0.0
-        }
-      ],
+      "percentual": 0,
+      "categorias": [],
       "lancamentos": [],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-31T21:37:52.932659"
+      "atualizado_em": "2027-01-01T02:17:57.343653"
     },
     {
       "slug": "conferências",
       "nome": "Conferências",
-      "orcamento": 125840.0,
-      "total_gasto": 89228.47,
-      "disponivel": 36611.53,
-      "percentual": 70.9,
-      "categorias": [
-        {
-          "nome": "Custos de Evento e Espaço",
-          "gasto": 20.28,
-          "orcamento": 210.0
-        },
-        {
-          "nome": "Custos de Evento e Espaço – Alimentação",
-          "gasto": 37875.55,
-          "orcamento": 48750.0
-        },
-        {
-          "nome": "Custos de Evento e Espaço – Estrutura de Espaço",
-          "gasto": 3305.74,
-          "orcamento": 780.0
-        },
-        {
-          "nome": "Custos de Evento e Espaço – Locação",
-          "gasto": 28163.3,
-          "orcamento": 21000.0
-        },
-        {
-          "nome": "Materiais e Custos Operacionais",
-          "gasto": 430.64,
-          "orcamento": 3100.0
-        },
-        {
-          "nome": "Materiais e Custos Operacionais – Auxílios Operacionais",
-          "gasto": 14.99,
-          "orcamento": 1390.0
-        },
-        {
-          "nome": "Materiais e Custos Operacionais – Banners e Backdrops",
-          "gasto": 971.74,
-          "orcamento": 2550.0
-        },
-        {
-          "nome": "Materiais e Custos Operacionais – Crachás e Lanyards",
-          "gasto": 1082.6,
-          "orcamento": 3450.0
-        },
-        {
-          "nome": "Materiais e Custos Operacionais – Impressão e Papelaria",
-          "gasto": 1742.45,
-          "orcamento": 210.0
-        },
-        {
-          "nome": "Materiais e Custos Operacionais – Items de Parcerias",
-          "gasto": 12857.12,
-          "orcamento": 16700.0
-        },
-        {
-          "nome": "Reconhecimento e Premiações",
-          "gasto": 595.1,
-          "orcamento": 0.0
-        },
-        {
-          "nome": "Viagens e Hospedagem – Hospedagem Palestrantes",
-          "gasto": 409.0,
-          "orcamento": 0.0
-        },
-        {
-          "nome": "Viagens e Hospedagem – Palestrantes",
-          "gasto": 1251.74,
-          "orcamento": 27700.0
-        },
-        {
-          "nome": "Viagens e Hospedagem – Transporte Local Board",
-          "gasto": 508.22,
-          "orcamento": 0.0
-        }
-      ],
+      "orcamento": 0.0,
+      "total_gasto": 0,
+      "disponivel": 0.0,
+      "percentual": 0,
+      "categorias": [],
       "lancamentos": [],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-31T21:37:52.932659"
+      "atualizado_em": "2027-01-01T02:17:57.343653"
     },
     {
       "slug": "gente-&-gestão",
       "nome": "Gente & Gestão",
-      "orcamento": 47575.0,
-      "total_gasto": 41398.11,
-      "disponivel": 6176.89,
-      "percentual": 87.0,
-      "categorias": [
-        {
-          "nome": "Custos de Evento e Espaço – Alimentação Board",
-          "gasto": 681.39,
-          "orcamento": 2775.0
-        },
-        {
-          "nome": "Despesas Administrativas – Taxas Bancárias",
-          "gasto": 81.4,
-          "orcamento": 0.0
-        },
-        {
-          "nome": "Treinamento e Desenvolvimento – Board",
-          "gasto": 507.65,
-          "orcamento": 0.0
-        },
-        {
-          "nome": "Viagens e Hospedagem – Board",
-          "gasto": 10255.33,
-          "orcamento": 11000.0
-        },
-        {
-          "nome": "Viagens e Hospedagem – Hospedagem Board",
-          "gasto": 20801.01,
-          "orcamento": 22000.0
-        },
-        {
-          "nome": "Viagens e Hospedagem – Hospedagem Palestrantes",
-          "gasto": 4430.52,
-          "orcamento": 0.0
-        },
-        {
-          "nome": "Viagens e Hospedagem – Transporte Local Board",
-          "gasto": 4640.81,
-          "orcamento": 8600.0
-        }
-      ],
+      "orcamento": 0.0,
+      "total_gasto": 0,
+      "disponivel": 0.0,
+      "percentual": 0,
+      "categorias": [],
       "lancamentos": [],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-31T21:37:52.932659"
+      "atualizado_em": "2027-01-01T02:17:57.343653"
     },
     {
       "slug": "impacto-social",
       "nome": "Impacto Social",
-      "orcamento": 103025.0,
-      "total_gasto": 18095.16,
-      "disponivel": 84929.84,
-      "percentual": 17.6,
-      "categorias": [
-        {
-          "nome": "Auxílios e Subsídios - Provas",
-          "gasto": 3586.94,
-          "orcamento": 26765.0
-        },
-        {
-          "nome": "Auxílios e Subsídios - Taxas Universitárias",
-          "gasto": 3946.74,
-          "orcamento": 16770.0
-        },
-        {
-          "nome": "Viagens e Hospedagem",
-          "gasto": 8040.26,
-          "orcamento": 5340.0
-        },
-        {
-          "nome": "Viagens e Hospedagem – Board",
-          "gasto": 1011.0,
-          "orcamento": 4200.0
-        },
-        {
-          "nome": "Viagens e Hospedagem – Hospedagem Board",
-          "gasto": 1510.22,
-          "orcamento": 2400.0
-        }
-      ],
+      "orcamento": 0.0,
+      "total_gasto": 0,
+      "disponivel": 0.0,
+      "percentual": 0,
+      "categorias": [],
       "lancamentos": [],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-31T21:37:52.932659"
+      "atualizado_em": "2027-01-01T02:17:57.343653"
     },
     {
       "slug": "presidência",
       "nome": "Presidência",
-      "orcamento": 9505.0,
-      "total_gasto": 11927.23,
+      "orcamento": 0.0,
+      "total_gasto": 0,
       "disponivel": 0.0,
-      "percentual": 125.5,
-      "categorias": [
-        {
-          "nome": "Custos de Evento e Espaço – Alimentação Board",
-          "gasto": 399.07,
-          "orcamento": 0.0
-        },
-        {
-          "nome": "Custos de Evento e Espaço – Estrutura de Espaço",
-          "gasto": 130.81,
-          "orcamento": 0.0
-        },
-        {
-          "nome": "Viagens e Hospedagem",
-          "gasto": 7817.74,
-          "orcamento": 0.0
-        },
-        {
-          "nome": "Viagens e Hospedagem – Board",
-          "gasto": 1902.62,
-          "orcamento": 7680.0
-        },
-        {
-          "nome": "Viagens e Hospedagem – Hospedagem Palestrantes",
-          "gasto": 203.63,
-          "orcamento": 75.0
-        },
-        {
-          "nome": "Viagens e Hospedagem – Transporte Local Board",
-          "gasto": 1473.36,
-          "orcamento": 0.0
-        }
-      ],
+      "percentual": 0,
+      "categorias": [],
       "lancamentos": [],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-31T21:37:52.932659"
+      "atualizado_em": "2027-01-01T02:17:57.343653"
     },
     {
       "slug": "rede-brasa",
       "nome": "Rede BRASA",
-      "orcamento": 8782.97,
-      "total_gasto": 3562.57,
-      "disponivel": 5220.4,
-      "percentual": 40.6,
-      "categorias": [
-        {
-          "nome": "Materiais e Custos Operacionais",
-          "gasto": 982.6,
-          "orcamento": 57.99
-        },
-        {
-          "nome": "Materiais e Custos Operacionais – Impressão e Papelaria",
-          "gasto": 272.94,
-          "orcamento": 0.0
-        },
-        {
-          "nome": "Reconhecimento e Premiações – Merchandising",
-          "gasto": 604.8,
-          "orcamento": 1692.5
-        },
-        {
-          "nome": "Reconhecimento e Premiações – Prêmios",
-          "gasto": 889.2,
-          "orcamento": 2482.48
-        },
-        {
-          "nome": "Reconhecimento e Premiações – Sorteios",
-          "gasto": 20.18,
-          "orcamento": 600.0
-        },
-        {
-          "nome": "Viagens e Hospedagem",
-          "gasto": 792.85,
-          "orcamento": 600.0
-        }
-      ],
+      "orcamento": 0.0,
+      "total_gasto": 0,
+      "disponivel": 0.0,
+      "percentual": 0,
+      "categorias": [],
       "lancamentos": [],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-31T21:37:52.932659"
+      "atualizado_em": "2027-01-01T02:17:57.343653"
     },
     {
       "slug": "relações-corporativas",
       "nome": "Relações Corporativas",
       "orcamento": 0.0,
-      "total_gasto": 200.63,
+      "total_gasto": 0,
       "disponivel": 0.0,
       "percentual": 0,
-      "categorias": [
-        {
-          "nome": "Materiais e Custos Operacionais – Items de Parcerias",
-          "gasto": 200.63,
-          "orcamento": 0.0
-        }
-      ],
+      "categorias": [],
       "lancamentos": [],
-      "faturas": [
-        {
-          "id": "2304",
-          "numero": "1072",
-          "parceiro": "Vivo",
-          "iniciativa": "—",
-          "descricao": "Pacote GOLD: \n- Execução imediata.\n- 1 post no LinkedIn.\n- 1 post no Instagram.\n- 2 stories em imagem.\n- 3 stories em vídeo.\n- 3 newsletters.\n- 1 info-session online.\n- Consultoria de Summer com a BRASA incluída.",
-          "data": "2026-12-04",
-          "vencimento": "2027-01-03",
-          "total": 9840.0,
-          "emAberto": 9840.0,
-          "status": "Pendente"
-        },
-        {
-          "id": "2301",
-          "numero": "1071",
-          "parceiro": "Bain & Company",
-          "iniciativa": "—",
-          "descricao": "",
-          "data": "2026-12-02",
-          "vencimento": "2027-01-01",
-          "total": 29900.0,
-          "emAberto": 29900.0,
-          "status": "Pendente"
-        },
-        {
-          "id": "2289",
-          "numero": "1070",
-          "parceiro": "Trinity College Dublin",
-          "iniciativa": "—",
-          "descricao": "-30 min slot at the University Fair (15 min talk + 15 min Q&A)\n-Partnership post on BRASA’s Instagram and LinkedIn\n-Logo on event materials\n-Right to use event images in your own materials\n-Participant mailing list",
-          "data": "2026-11-27",
-          "vencimento": "2026-12-27",
-          "total": 1100.0,
-          "emAberto": 1100.0,
-          "status": "Atrasado"
-        },
-        {
-          "id": "2288",
-          "numero": "1069",
-          "parceiro": "GRPQA LTDA (QuintoAndar)",
-          "iniciativa": "Mentorias",
-          "descricao": "PACOTE SILVER\n 4 representantes na conferência\n• Stand na Feira de Carreiras\n• Divulgação de vaga no Portal BRASA\n• Exposição no backdrop, aplicativo e redes sociais da conferência\n• Workshop na conferência\n• Acesso ao Portal de Talentos BRASA (CVs dos participantes)\n• Mailing list dos participantes\n• Item co-branded com exposição baixa",
-          "data": "2026-11-23",
-          "vencimento": "2027-01-22",
-          "total": 11650.0,
-          "emAberto": 11650.0,
-          "status": "Pendente"
-        },
-        {
-          "id": "2284",
-          "numero": "1068",
-          "parceiro": "Stone",
-          "iniciativa": "—",
-          "descricao": "",
-          "data": "2026-11-22",
-          "vencimento": "2026-12-22",
-          "total": 45000.0,
-          "emAberto": 45000.0,
-          "status": "Atrasado"
-        },
-        {
-          "id": "2283",
-          "numero": "1067",
-          "parceiro": "Enter",
-          "iniciativa": "—",
-          "descricao": "",
-          "data": "2026-11-22",
-          "vencimento": "2026-12-22",
-          "total": 37800.0,
-          "emAberto": 37800.0,
-          "status": "Atrasado"
-        },
-        {
-          "id": "2174",
-          "numero": "1066",
-          "parceiro": "REFER",
-          "iniciativa": "—",
-          "descricao": "",
-          "data": "2026-11-18",
-          "vencimento": "2026-12-18",
-          "total": 3000.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "2116",
-          "numero": "1065",
-          "parceiro": "BCG",
-          "iniciativa": "—",
-          "descricao": "Pacote Bronze BRASA em Casa e Pacote Bronze BRASA Summit Europa",
-          "data": "2026-11-09",
-          "vencimento": "2026-12-09",
-          "total": 7890.0,
-          "emAberto": 7890.0,
-          "status": "Atrasado"
-        },
-        {
-          "id": "2111",
-          "numero": "1064",
-          "parceiro": "GALAPAGOS CAPITAL INVES P",
-          "iniciativa": "—",
-          "descricao": "",
-          "data": "2026-11-05",
-          "vencimento": "2026-12-05",
-          "total": 7500.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "2084",
-          "numero": "1062",
-          "parceiro": "Sabesp",
-          "iniciativa": "—",
-          "descricao": "",
-          "data": "2026-10-22",
-          "vencimento": "2026-11-21",
-          "total": 3000.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "2083",
-          "numero": "1061",
-          "parceiro": "iFood",
-          "iniciativa": "—",
-          "descricao": "",
-          "data": "2026-10-20",
-          "vencimento": "2026-11-19",
-          "total": 2000.0,
-          "emAberto": 2000.0,
-          "status": "Atrasado"
-        },
-        {
-          "id": "1953",
-          "numero": "1060",
-          "parceiro": "Wildlife Studios Inc.",
-          "iniciativa": "Brasa em Casa",
-          "descricao": "PO 4500001191\n\nBRASA em CASA: Silver\n\n4 Representantes na Conferência\nStand na Feira de Carreiras\nDivulgação da empresa nas Redes Sociais\nDivulgação de vaga no Portal BRASA\nExposição no Backdrop + App da Conferência\nMailing List dos Participantes\nItens co-branded no kit do participante (exposição baixa)\nWorkshop na conferência\nAcesso ao Portal de Talentos BRASA (com CVs dos Participantes)",
-          "data": "2026-10-15",
-          "vencimento": "2026-11-14",
-          "total": 3690.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "1950",
-          "numero": "1058",
-          "parceiro": "REFER",
-          "iniciativa": "—",
-          "descricao": "Pacote Bronze de Startups BRASA Summit Américas 2026.",
-          "data": "2026-10-14",
-          "vencimento": "2026-11-13",
-          "total": 0.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "1951",
-          "numero": "1059",
-          "parceiro": "BANCO PINE",
-          "iniciativa": "—",
-          "descricao": "",
-          "data": "2026-10-14",
-          "vencimento": "2026-11-13",
-          "total": 4640.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "1947",
-          "numero": "1057",
-          "parceiro": "ONEVC",
-          "iniciativa": "—",
-          "descricao": "",
-          "data": "2026-10-08",
-          "vencimento": "2026-11-07",
-          "total": 3600.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "1939",
-          "numero": "1055",
-          "parceiro": "Ruvo",
-          "iniciativa": "—",
-          "descricao": "",
-          "data": "2026-09-28",
-          "vencimento": "2026-10-28",
-          "total": 2500.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "1937",
-          "numero": "1054",
-          "parceiro": "AlphaSights Inc",
-          "iniciativa": "—",
-          "descricao": "",
-          "data": "2026-09-25",
-          "vencimento": "2026-10-25",
-          "total": 4000.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "1932",
-          "numero": "1052",
-          "parceiro": "WGMI TECNOLOGIAS LTDA",
-          "iniciativa": "—",
-          "descricao": "",
-          "data": "2026-09-23",
-          "vencimento": "2026-10-23",
-          "total": 17050.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "1933",
-          "numero": "1053",
-          "parceiro": "IGC Partners",
-          "iniciativa": "—",
-          "descricao": "",
-          "data": "2026-09-23",
-          "vencimento": "2026-10-23",
-          "total": 8250.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "1869",
-          "numero": "1051",
-          "parceiro": "Talenses",
-          "iniciativa": "—",
-          "descricao": "Pacote Silver",
-          "data": "2026-09-18",
-          "vencimento": "2026-10-18",
-          "total": 6000.0,
-          "emAberto": 52.0,
-          "status": "Atrasado"
-        },
-        {
-          "id": "1748",
-          "numero": "Bain & Co",
-          "parceiro": "Bain & Company",
-          "iniciativa": "BRASA Summit EU",
-          "descricao": "",
-          "data": "2026-09-06",
-          "vencimento": "2027-01-01",
-          "total": 6500.0,
-          "emAberto": 6500.0,
-          "status": "Pendente"
-        },
-        {
-          "id": "1745",
-          "numero": "Ibiuna",
-          "parceiro": "Ibiuna",
-          "iniciativa": "BRASA Summit AM",
-          "descricao": "",
-          "data": "2026-08-26",
-          "vencimento": "2026-10-25",
-          "total": 2850.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "1744",
-          "numero": "BR Partners",
-          "parceiro": "BR Partners BCO de Invest",
-          "iniciativa": "BRASA Summit AM",
-          "descricao": "Personalizado",
-          "data": "2026-08-25",
-          "vencimento": "2026-10-24",
-          "total": 8500.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "1713",
-          "numero": "1050",
-          "parceiro": "Ruvo",
-          "iniciativa": "Brasa em Casa",
-          "descricao": "PACOTE PERSONALIZADO\n3 Representantes na Conferência\nDivulgação da empresa nas Redes Sociais e newsletter \nDireito ao uso de imagens do evento para campanhas promocionais da empresa\nBanner para conferência\nPanfleto no kit do participante\nLogo no backdrop + slides + BRASApp\nMailing list dos participantes da conferência\nWorkshop na conferência\nGarantia de palestrante na conferência",
-          "data": "2026-08-05",
-          "vencimento": "2026-09-04",
-          "total": 2920.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "1708",
-          "numero": "1049",
-          "parceiro": "Ambev S.A.",
-          "iniciativa": "—",
-          "descricao": "PACOTE BRONZE BeC\nRepresentantes na Conferência: 2\nDivulgação da Empresa nas Redes Sociais\nLogo no Backdrop\nStand na Feira de Carreiras\nWorkshop na Conferência",
-          "data": "2026-07-20",
-          "vencimento": "2026-08-19",
-          "total": 9000.0,
-          "emAberto": 9000.0,
-          "status": "Atrasado"
-        },
-        {
-          "id": "1577",
-          "numero": "1048",
-          "parceiro": "Enter",
-          "iniciativa": "—",
-          "descricao": "PACOTE GOLD\n• Quatro Representantes na Conferência\n• Stand na Feira de Carreiras\n• Divulgação da empresa nas Redes Sociais\n• Divulgação de vaga no Portal BRASA\n• Exposição no Backdrop + App da Conferência\n• Mailing List dos Participantes\n• Itens co-branded no kit do participante\n• Workshop na conferência\n• Acesso ao Portal de Talentos BRASA (com CVs dos Participantes)\n• Slot de vídeo na conferência\n• Garantia de convite à palestrante na conferência\n• Imersão BRASA x Enter\"",
-          "data": "2026-07-03",
-          "vencimento": "2026-08-02",
-          "total": 6000.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "1576",
-          "numero": "1047",
-          "parceiro": "Nuclea",
-          "iniciativa": "—",
-          "descricao": "BRASA em Casa 2026 (Silver)\n\n4 Representantes na Conferência\nStand na Feira de Carreiras\nDivulgação da empresa nas Redes Sociais\nDivulgação de vaga no Portal BRASA\nExposição no Backdrop + App da Conferência\nMailing List dos Participantes\nItens co-branded no kit do participante (Exposição baixa)\nWorkshop na conferência\nAcesso ao Portal de Talentos BRASA (com CVs dos Participantes)",
-          "data": "2026-07-03",
-          "vencimento": "2026-08-02",
-          "total": 3690.0,
-          "emAberto": 3690.0,
-          "status": "Atrasado"
-        },
-        {
-          "id": "1565",
-          "numero": "1046",
-          "parceiro": "MEVO",
-          "iniciativa": "Brasa em Casa",
-          "descricao": "Parceria na conferência BRASA em CASA. O valor corresponde ao preço do catering fornecido pela Nutri Jr.",
-          "data": "2026-06-26",
-          "vencimento": "2026-07-26",
-          "total": 17922.56,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "1560",
-          "numero": "1043",
-          "parceiro": "Base Exchange S.A.",
-          "iniciativa": "—",
-          "descricao": "BRASA em Casa 2026 (Silver Personalizado)\n\n4 representantes na conferência\nStand na Feira de Carreiras\nDivulgação da empresa nas Redes Sociais\nMailing List dos Participantes\nExposição no Backdrop e Aplicativo da Conferência\nItem de Exposição Baixa no Kit do Participante\nWorkshop na Conferência\nAcesso ao Portal de Talentos BRASA (com CVs dos Participantes)\nGarantia de Convite a palestrante\n\nBRASA Summit Américas 2026 (Silver Personalizado)\n\n4 representantes na conferência\nStand na Feira de Carreiras\nDivulgação da empresa nas Redes Sociais\nMailing List dos Participantes\nExposição no Backdrop e Aplicativo da Conferência\nItem de Exposição Baixa no Kit do Participante\nWorkshop na Conferência\nAcesso ao Portal de Talentos BRASA (com CVs dos Participantes)\nGarantia de Convite a palestrante\"",
-          "data": "2026-06-25",
-          "vencimento": "2026-07-25",
-          "total": 15750.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "1561",
-          "numero": "1044",
-          "parceiro": "Spectra Investimentos",
-          "iniciativa": "—",
-          "descricao": "PACOTE BRONZE\nTrês Representantes na Conferência \nStand na Feira de carreiras\nDivulgação da empresa nas Redes Sociais\nExposição no Backdrop + App da Conferência\nMailing List dos Participantes",
-          "data": "2026-06-25",
-          "vencimento": "2026-07-25",
-          "total": 2155.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "1559",
-          "numero": "Mappit",
-          "parceiro": "Mappit",
-          "iniciativa": "—",
-          "descricao": "",
-          "data": "2026-06-24",
-          "vencimento": "2026-08-23",
-          "total": 1000.0,
-          "emAberto": 1000.0,
-          "status": "Atrasado"
-        },
-        {
-          "id": "1063",
-          "numero": "1042",
-          "parceiro": "Crebit Pay",
-          "iniciativa": "—",
-          "descricao": "",
-          "data": "2026-05-19",
-          "vencimento": "2026-06-18",
-          "total": 6100.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "1017",
-          "numero": "BTG PACTUAL",
-          "parceiro": "BTG PACTUAL NY CORPORATION",
-          "iniciativa": "BRASA Mantenedoria",
-          "descricao": "The purpose of this Agreement is the sponsorship to be provided by BTG Pactual to BRASA exclusively for the development of Projects aimed at connecting with university students through conferences, events, and university visits.",
-          "data": "2026-04-14",
-          "vencimento": "2026-05-14",
-          "total": 200000.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "1014",
-          "numero": "1040",
-          "parceiro": "Minerva University",
-          "iniciativa": "Passaporte BRASA",
-          "descricao": "BRASA Passaporte: Personalizado\n• Uni Fair participation\n• webinar\n• mailing list\n• online info session\n• advertisement on the promotional materials",
-          "data": "2026-04-09",
-          "vencimento": "2026-05-09",
-          "total": 1300.0,
-          "emAberto": 1300.0,
-          "status": "Atrasado"
-        },
-        {
-          "id": "885",
-          "numero": "1039",
-          "parceiro": "iFood",
-          "iniciativa": "Brasa em Casa",
-          "descricao": "BRASA em Casa:\n- Divulgação da Empresa nas Redes Sociais\n- Exposição no Backdrop + App da Conferência\n- Divulgação Vaga no Portal\n- Stand na Feira de Carreiras (3 representantes)",
-          "data": "2026-04-06",
-          "vencimento": "2026-05-06",
-          "total": 2500.0,
-          "emAberto": 2500.0,
-          "status": "Atrasado"
-        },
-        {
-          "id": "869",
-          "numero": "1038",
-          "parceiro": "Grinnell College",
-          "iniciativa": "—",
-          "descricao": "BRASA Passaporte: BRONZE\n• University Fair Participation\n• Social media post promoting the institution as a BRASA partner (Instagram & LinkedIn) and mailing list \n•  Right to Use Images from the Event for Promotional Material\n•  Logo on the Event Materials \n•  Mailing List",
-          "data": "2026-04-01",
-          "vencimento": "2026-05-01",
-          "total": 875.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "867",
-          "numero": "1036",
-          "parceiro": "London School of Business",
-          "iniciativa": "—",
-          "descricao": "",
-          "data": "2026-03-31",
-          "vencimento": "2026-04-30",
-          "total": 1180.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "851",
-          "numero": "1035",
-          "parceiro": "EMS",
-          "iniciativa": "BRASA Summit Innovation",
-          "descricao": "Exposição de Marca\n- 6 semanas de divulgação\n- 2 post LinkedIn\n- 1 post instagram\n- 4 storiee imagem insta\n- 1 storiee vídeo\n- 1 Info Session online",
-          "data": "2026-03-30",
-          "vencimento": "2026-04-29",
-          "total": 3000.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "849",
-          "numero": "1034",
-          "parceiro": "University of Oklahoma",
-          "iniciativa": "—",
-          "descricao": "",
-          "data": "2026-03-27",
-          "vencimento": "2026-04-26",
-          "total": 850.0,
-          "emAberto": 850.0,
-          "status": "Atrasado"
-        },
-        {
-          "id": "843",
-          "numero": "Fundação Itaú",
-          "parceiro": "Fundacao Itau",
-          "iniciativa": "—",
-          "descricao": "Pacote Silver",
-          "data": "2026-03-23",
-          "vencimento": "2026-05-22",
-          "total": 27800.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "791",
-          "numero": "1031",
-          "parceiro": "Itaú",
-          "iniciativa": "—",
-          "descricao": "MANTENEDORIA BRASA - R$360,000.00 por ano (2026, 2027)\n- Pacotes GOLD nas quatro conferências presenciais BRASA\n• 5 Participantes em cada evento\n• Stand na Feira de Carreiras\n• Divulgação da empresa nas Redes Sociais\n• Divulgação de vaga no Portal BRASA\n• Exposição no Backdrop + App da Conferência\n• Mailing List dos Participantes\n• Itens co-branded no kit do participante (Exposição Alta)\n• Workshop na conferência\n• Acesso ao Portal de Talentos BRASA (com CVs dos Participantes)\n• Slot de vídeo na conferência\n• Sala de Entrevista na conferência\n• Garantia de convite à palestrante na conferência\n\n- Co-criação de iniciativas personalizadas com a Rede BRASA, feito a realização de info-sessions, case studies, treinamentos e workshops online com a Rede BRASA\n\n- Exposição nos canais digitais da BRASA:\n• Divulgação completa de até 5 vagas anuais no nosso portal de talentos;\n• Divulgações mensais na Newsletter quinzenal da BRASA (40k subscribers);\n• Posts bimestrais no Instagram da BRASA (52k seguidores) e LinkedIn (25k seguidores);\n• Exposição como Mantenedor BRASA em todas iniciativas com a Rede;\n\n- Outros benefícios\n• Presença de 2 representantes no Welcome Dinner BRASA em todas as conferências;\n• Participação no programa BRASA Next com mentores;\n• Concepção de Roadshow em universidades norte americanas e europeias;\n• Avaliador no Painel Final de Bolsas e Iniciativas exclusivas com bolsistas BRASA\n• Produção de todos os materiais que serão utilizados nas conferências",
-          "data": "2026-02-24",
-          "vencimento": "2026-03-26",
-          "total": 60000.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "790",
-          "numero": "TAKO",
-          "parceiro": "TAKO",
-          "iniciativa": "—",
-          "descricao": "",
-          "data": "2026-02-23",
-          "vencimento": "2026-04-24",
-          "total": 5665.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "767",
-          "numero": "Concordia",
-          "parceiro": "Concordia University Wisconsin",
-          "iniciativa": "—",
-          "descricao": "Passaporte Bronze",
-          "data": "2026-01-23",
-          "vencimento": "2026-03-24",
-          "total": 875.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "752",
-          "numero": "1029",
-          "parceiro": "Rice University",
-          "iniciativa": "Passaporte BRASA",
-          "descricao": "GOLD Package",
-          "data": "2026-01-21",
-          "vencimento": "2026-02-20",
-          "total": 1581.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "748",
-          "numero": "Illinois",
-          "parceiro": "Illinois Institute of Technology",
-          "iniciativa": "—",
-          "descricao": "\"BRASA Passaporte: GOLD\n- University Fair Participation\n- Post Intagram e LinkedIn (BRASA Partner)\n- Right to use images for promotional material\n- Logo on event's material\n- Mailing List \n- Webinar with BRASA Mentees\n- BRASA Newsletter Advertisement \n- Promotional Video\"",
-          "data": "2026-01-18",
-          "vencimento": "2026-03-19",
-          "total": 1550.0,
-          "emAberto": 0.0,
-          "status": "Pago"
-        },
-        {
-          "id": "745",
-          "numero": "John Cabot University",
-          "parceiro": "John Cabot University",
-          "iniciativa": "Passaporte BRASA",
-          "descricao": "• University Fair Participation\n• Social media post promoting the institution as a BRASA partner (Instagram & LinkedIn)\n•  Right to Use Images from the Event for Promotional Material\n•  Logo on the Event Materials",
-          "data": "2026-01-15",
-          "vencimento": "2026-03-16",
-          "total": 695.25,
-          "emAberto": 0.0,
-          "status": "Pago"
-        }
-      ],
-      "receita_total": 598668.81,
-      "a_receber": 170072.0,
-      "parcerias_ativas": 41,
-      "atualizado_em": "2026-12-31T21:37:52.932659"
+      "faturas": [],
+      "receita_total": 0,
+      "a_receber": 0,
+      "parcerias_ativas": 0,
+      "atualizado_em": "2027-01-01T02:17:57.343653"
     },
     {
       "slug": "tecnologia",
       "nome": "Tecnologia",
-      "orcamento": 36854.0,
-      "total_gasto": 5214.79,
-      "disponivel": 31639.21,
-      "percentual": 14.1,
-      "categorias": [
-        {
-          "nome": "Marketing e Comunicação – Sites",
-          "gasto": 40.49,
-          "orcamento": 0.0
-        },
-        {
-          "nome": "Reconhecimento e Premiações – Prêmios",
-          "gasto": 60.0,
-          "orcamento": 0.0
-        },
-        {
-          "nome": "Tecnologia e Software – Adobe etc.",
-          "gasto": 577.43,
-          "orcamento": 0.0
-        },
-        {
-          "nome": "Tecnologia e Software – AWS",
-          "gasto": 1067.8,
-          "orcamento": 24720.0
-        },
-        {
-          "nome": "Tecnologia e Software – Outros",
-          "gasto": 3197.16,
-          "orcamento": 7934.0
-        },
-        {
-          "nome": "Tecnologia e Software – Zoom / Twilio / Zapier",
-          "gasto": 271.91,
-          "orcamento": 4200.0
-        }
-      ],
+      "orcamento": 0.0,
+      "total_gasto": 0,
+      "disponivel": 0.0,
+      "percentual": 0,
+      "categorias": [],
       "lancamentos": [],
       "faturas": [],
       "receita_total": 0.0,
       "a_receber": 0.0,
       "parcerias_ativas": 0,
-      "atualizado_em": "2026-12-31T21:37:52.932659"
+      "atualizado_em": "2027-01-01T02:17:57.343653"
     }
   ]
 }
